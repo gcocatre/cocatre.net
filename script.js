@@ -1,15 +1,22 @@
-var galery = document.getElementById('allPhotos');
-var nodes = galery.getElementsByClassName('photo');
-var selected = 0;
+let gallery = document.getElementById('allPhotos');
+let nodes = gallery.getElementsByClassName('photo');
+let selected = 0;
+let ticking = false;
 
-document.addEventListener('keydown', function(e) {
-  if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
-    select(selected + 1);
+document.addEventListener('keydown', function(event) {
+  if (!ticking) {
+      if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+      select(selected + 1);
+    }
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
+      select(selected - 1);
+    }
+    event.preventDefault();
+    setTimeout(() => {
+      ticking = false;
+    }, 100);
+    ticking = true;
   }
-  if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
-    select(selected - 1);
-  }
-  e.preventDefault();
 });
 
 function select(index) {
