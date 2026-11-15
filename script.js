@@ -3,7 +3,7 @@ let nodes = gallery.getElementsByClassName('photo');
 let selected = 0;
 let ticking = false;
 
-document.addEventListener('keydown', function(event) {
+document.addEventListener('keydown', (event) => {
   if (!ticking) {
       if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
       select(selected + 1);
