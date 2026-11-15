@@ -1,5 +1,5 @@
-var ul = document.querySelector('ul');
-var nodes = document.querySelectorAll('li');
+var galery = document.getElementById('allPhotos');
+var nodes = galery.getElementsByClassName('photo');
 var selected = 0;
 
 document.addEventListener('keydown', function(e) {
