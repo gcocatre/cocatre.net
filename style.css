@@ -10,6 +10,7 @@ html {
 body {
   margin: 0;
   padding: 0;
+  width: 100vw;
   height: 100vh;
   overflow: hidden;
 }
@@ -18,10 +19,8 @@ div {
   margin: 0;
   padding: 0;
   border: none;
+  width: 100vw;
   height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 ul {
@@ -30,7 +29,6 @@ ul {
   width: 100vw;
   height: 100vh;
   display: flex;
-  justify-content: left;
   gap: 0;
   overflow-x: scroll;
   scroll-snap-type: x mandatory;
@@ -38,11 +36,11 @@ ul {
 
 li {
   list-style-type: none;
-  border: none;
-  margin: 0;
-  padding: 0;
+  display: flex;
   align-items: center;
   justify-content: center;
+  margin: 0;
+  padding: 0;
   flex: 0 0 100%;
   scroll-snap-align: center;
 }
@@ -50,7 +48,6 @@ li {
 img {
   display: block;
   margin: auto;
-  padding: 0;
   border: none;
   width: auto;
   height: auto;
