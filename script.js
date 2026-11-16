@@ -27,6 +27,10 @@ function next() {
   select(selected + 1);
 }
 
+function current() {
+  nodes[selected].scrollIntoView();
+}
+
 function select(index) {
   if (index < 0) {
     selected = nodes.length - 1;
