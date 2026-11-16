@@ -1,8 +1,28 @@
+// window.matchMedia("(dynamic-range: standard)").matches
+
+let expandedHeader = false;
+
+function expandHeader() {
+  if (expandedHeader) {
+    expandedHeader = false;
+    document.getElementById('expandedHeader').style.display = 'none';
+    document.getElementById('expandedHeader').className = 'compacted';
+    document.getElementById('compactedHeader').style.display = 'block';
+    document.getElementById('compactedHeader').className = 'expanded';
+  } else {
+    expandedHeader = true;
+    document.getElementById('compactedHeader').style.display = 'none';
+    document.getElementById('compactedHeader').className = 'compacted';
+    document.getElementById('expandedHeader').style.display = 'block';
+    document.getElementById('expandedHeader').className = 'expanded';
+  }
+}
+
 let photos = [
-  '_GCZ0940.avif',
-  '_MG_7830.avif',
-  '_GCZ1559.avif',
-  '_GCZ4982.avif',
+  '/images/portraits/_GCZ0940.avif',
+  '/images/architecture/_MG_7830.avif',
+  '/images/concerts/BiZE/_GCZ1559.avif',
+  '/images/concerts/Roadback/_GCZ4982.avif',
 ];
 
 let orientations = [

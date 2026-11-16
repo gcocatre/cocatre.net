@@ -5,14 +5,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HDR Dynamic</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/styles/style.css">
   <meta name="description" content="Test for HDR photos">
-  <script src="script.js" defer></script>
+  <script src="/scripts/script.js" defer></script>
 </head>
 
 <body>
-  <div id="topbar">Guillaume Cocatre-Zilgien | Photographie HDR</div>
-  <div class="photo"><img id="currentPhoto" class="portrait" type="image/avif" src="_GCZ0940.avif" width="1440" height="2160"></div>
+  <header id="topbar" onclick="expandHeader()">
+    <h1 id="expandedHeader" class="compacted">&copy; Guillaume Cocatre-Zilgien | Photographie <em>HDR</em></h1>
+    <div id="compactedHeader" class="expanded">•••</div>
+  </header>
+  <div class="photo"><img id="currentPhoto" class="portrait" type="image/avif" src="/images/portraits/_GCZ0940.avif"
+      width="1440" height="2160"></div>
   <div id="top" onclick="previous()"></div>
   <div id="right" onclick="next()"></div>
   <div id="bottom" onclick="next()"></div>

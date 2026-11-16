@@ -17,7 +17,8 @@ html, body {
   border: none;
 }
 
-div#topbar {
+#topbar {
+  /* display: none; */
   z-index: 3;
   position: absolute;
   top: 0px;
@@ -25,14 +26,64 @@ div#topbar {
   width: 90dvw;
   height: auto;
   margin: 0;
-  padding: 0.5em 0 0 0.5em;
+  padding: 0.3em 0 0.3em 0;
   background-color: transparent;
-  color: #fff;
+  color: #333;
   border: none;
+  /* border-bottom: medium solid #444; */
   position: fixed;
   text-align: center;
   font-family: Arial, Helvetica, sans-serif;
-  font-size: small;
+  font-size: 100%;
+  font-weight: normal;
+}
+
+header h1,
+header div {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: medium;
+  font-weight: normal;
+}
+
+h1 em {
+  font-style: normal;
+  font-weight: normal;
+  background-color: inherit;
+  color: #666;
+}
+
+header #compactedHeader.compacted,
+header #expandedHeader.expanded {
+  cursor: zoom-out;
+}
+
+header #compactedHeader.expanded,
+header #expandedHeader.compacted {
+  cursor: zoom-in;
+}
+
+header #expandedHeader {
+  display: none;
+}
+
+header:hover #compactedHeader {
+  display: none;
+}
+
+header:hover #expandedHeader {
+  display: block;
+}
+
+header:hover #expandedHeader {
+  color: #666 !important;
+}
+
+header:hover #expandedHeader em {
+  color: #fff;
 }
 
 div#top,
