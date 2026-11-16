@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HDR Test</title>
+  <link rel="stylesheet" href="test.css">
+  <meta name="description" content="Test for HDR photos">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="photos">
+    <ul id="allPhotos" class="gallery">
+      <li class="photo"><img type="image/avif" src="_GCZ0940.avif" width="1440" height="2160"></li>
+      <li class="photo"><img type="image/avif" src="_MG_7830.avif" width="2160" height="1440"></li>
+      <li class="photo"><img type="image/avif" src="_GCZ1559.avif" width="1440" height="2160"></li>
+    </ul>
+  </div>
+  <div id="top" onclick="previous()"></div>
+  <div id="right" onclick="next()"></div>
+  <div id="bottom" onclick="next()"></div>
+  <div id="left" onclick="previous()"></div>
+</body>
+
+</html>

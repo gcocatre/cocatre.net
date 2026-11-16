@@ -19,6 +19,14 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
+function previous() {
+  select(selected - 1);
+}
+
+function next() {
+  select(selected + 1);
+}
+
 function select(index) {
   if (index < 0) {
     selected = nodes.length - 1;
