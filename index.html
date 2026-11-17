@@ -4,23 +4,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HDR Dynamic</title>
+  <title>GCZ | Photographie HDR</title>
   <link rel="stylesheet" href="/styles/style.css">
   <meta name="description" content="Test for HDR photos">
-  <script src="/scripts/script.js" defer></script>
+  <!-- <script src="/scripts/script.js" defer></script> -->
 </head>
 
 <body>
-  <header id="topbar" onclick="expandHeader()">
-    <h1 id="expandedHeader" class="compacted">&copy; Guillaume Cocatre-Zilgien | Photographie <em>HDR</em></h1>
-    <div id="compactedHeader" class="expanded">•••</div>
+  <nav><span>≡</span></nav>
+  <header>
+    <div id="avatar"><img src="/images/GCZ.avif" width="720" height="720" alt="avatar"></div>
+    <h1><span id="author" class="nobreak">Guillaume Cocatre-Zilgien</span><br><span class="nobreak">Photographie <abbr title="High Dynamic Range" lang="en">HDR</abbr></span></h1>
   </header>
-  <div class="photo"><img loading="lazy" id="currentPhoto" class="portrait" type="image/avif" src="/images/portraits/_GCZ0940.avif"
-      width="1440" height="2160"></div>
-  <div id="top" onclick="previous()"></div>
-  <div id="right" onclick="next()"></div>
-  <div id="bottom" onclick="next()"></div>
-  <div id="left" onclick="previous()"></div>
+  <section id="photoList">
+    <div class="portraitList">
+      <div class="smallPhoto portrait"><img loading="lazy" type="image/avif" src="/images/portraits/_GCZ0940.avif" width="1440" height="2160"></div>
+      <div class="smallPhoto portrait"><img loading="lazy" type="image/avif" src="/images/concerts/BiZE/_GCZ1559.avif" width="1440" height="2160"></div>
+    </div>
+    <div class="landscapeList">
+      <div class="smallPhoto landscape"><img loading="lazy" type="image/avif" src="/images/architecture/_MG_7830.avif" width="2160" height="1440"></div>
+      <div class="smallPhoto landscape"><img loading="lazy" type="image/avif" src="/images/concerts/Roadback/_GCZ4982.avif" width="2160" height="1440"></div>
+    </div>
+  </section>
 </body>
 
 </html>

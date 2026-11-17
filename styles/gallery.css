@@ -1,0 +1,179 @@
+html {
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1em;
+  line-height: 1.4;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100dvw;
+  height: 100dvh;
+  overflow: hidden;
+  border: none;
+}
+
+#topbar {
+  /* display: none; */
+  z-index: 3;
+  position: absolute;
+  top: 0px;
+  left: 5dvw;
+  width: 90dvw;
+  height: auto;
+  margin: 0;
+  padding: 0.3em 0 0.3em 0;
+  background-color: transparent;
+  color: #333;
+  border: none;
+  /* border-bottom: medium solid #444; */
+  position: fixed;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 100%;
+  font-weight: normal;
+}
+
+header h1,
+header div {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: medium;
+  font-weight: normal;
+}
+
+h1 em {
+  font-style: normal;
+  font-weight: normal;
+  background-color: inherit;
+  color: #666;
+}
+
+header #compactedHeader.compacted,
+header #expandedHeader.expanded {
+  cursor: zoom-out;
+}
+
+header #compactedHeader.expanded,
+header #expandedHeader.compacted {
+  cursor: zoom-in;
+}
+
+header #expandedHeader {
+  display: none;
+}
+
+header:hover #compactedHeader {
+  display: none;
+}
+
+header:hover #expandedHeader {
+  display: block;
+}
+
+header:hover #expandedHeader {
+  color: #666 !important;
+}
+
+header:hover #expandedHeader em {
+  color: #fff;
+}
+
+div#top,
+div#right,
+div#bottom,
+div#left {
+  z-index: 2;
+  background-color: transparent;
+  margin: 0;
+  padding: 0;
+  border: transparent;
+  position: fixed;
+  cursor: pointer;
+}
+
+div#top {
+  top: 0px;
+  left: 33%;
+  width: 34%;
+  height: 50%;
+}
+
+div#right {
+  top: 0px;
+  left: 67%;
+  width: 33%;
+  height: 100%;
+}
+
+div#bottom {
+  top: 50%;
+  left: 33%;
+  width: 34%;
+  height: 50%;
+}
+
+div#left {
+  top: 0px;
+  left: 0px;
+  width: 33%;
+  height: 100%;
+}
+
+div.smallPhoto {
+  margin: 1em;
+  padding: 0;
+  border: none;
+}
+
+div.smallPhoto img {
+  display: block;
+  margin: 0;
+  width: 50%;
+  height: auto;
+}
+
+div.photo {
+  z-index: 1;
+  position: fixed;
+  margin: 5dvh 5dvw;
+  padding: 0;
+  border: none;
+  width: 90dvw;
+  height: 80dvh;
+  display: flex;
+  gap: 0;
+  /* flex: 0 0 100%; */
+  align-items: center;
+  justify-content: center;
+}
+
+div.photo img {
+  z-index: 1;
+  display: block;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  padding: auto;
+  border: none;
+  width: auto;
+  height: auto;
+  max-width: 90dvw;
+  max-height: 90dvh;
+}
+
+img.portrait {
+  max-height: 90dvh !important;
+}
+
+img.landscape {
+  padding-top: 2ex !important;
+  max-height: 90dvh !important;
+}
