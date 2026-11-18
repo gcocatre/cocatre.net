@@ -65,6 +65,20 @@ abbr {
   color: #fff;
 }
 
+header a:link,
+header a:visited {
+  color: #999;
+  text-decoration: none;
+  border: none;
+}
+
+header a:link:hover,
+header a:visited:hover {
+  color: #fff;
+  text-decoration: none;
+  border: none;
+}
+
 .nobreak {
   white-space: preserve nowrap;
 }
@@ -98,6 +112,39 @@ section#photoList {
   max-width: 90dvw;
   margin: 5dvh 5dvw;
   padding: 0;
+}
+
+section.text {
+  display: block;
+  max-width: 90dvw;
+  margin: 5dvh 5dvw;
+  padding: 0 5vw;
+}
+
+section.text p {
+  line-height: 2em;
+  font-size: large;
+  font-family: monospace;
+  text-align: justify;
+  text-indent: 5em;
+}
+
+section.text em {
+  font-style: italic;
+}
+
+section.text a:link,
+section.text a:visited {
+  background-color: transparent !important;
+  color: #39f !important;
+  text-decoration: none !important;
+}
+
+section.text a:link:hover,
+section.text a:visited:hover {
+  background-color: transparent !important;
+  color: #39f !important;
+  text-decoration: underline !important;
 }
 
 div.portraitList,
@@ -227,12 +274,12 @@ footer a:visited:hover {
 }
 
 @media not (dynamic-range: high) {
-  #hdr {
+  abbr.hdr {
     color: red;
     text-decoration: line-through;
   }
 
-  /* #hdr::after {
+  /* abbr.hdr::after {
     content: " 🚫";
   } */
 }
