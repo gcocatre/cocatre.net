@@ -181,7 +181,12 @@ div.smallPhoto img {
 }
 
 @media not (dynamic-range: high) {
-  #hdr::after {
-    content: " 🚫";
+  #hdr {
+    color: red;
+    text-decoration: line-through;
   }
+
+  /* #hdr::after {
+    content: " 🚫";
+  } */
 }
