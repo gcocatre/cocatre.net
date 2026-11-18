@@ -123,11 +123,30 @@ section.text {
 
 section.text p {
   line-height: 2em;
-  font-size: large;
+  font-size: medium;
   font-family: monospace;
   text-align: justify;
   text-indent: 5em;
 }
+
+section.text p.back {
+  text-indent: unset;
+  text-align: right;
+}
+
+/* section.text p.back span.back {
+  background-color: transparent !important;
+  color: #39f !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+}
+
+section.text p.back span.back:hover {
+  background-color: transparent !important;
+  color: #39f !important;
+  text-decoration: underline !important;
+  cursor: pointer !important;
+} */
 
 section.text em {
   font-style: italic;
@@ -196,6 +215,7 @@ footer {
   margin: 5vh 2vw;
   background-color: transparent;
   color: #666;
+  font-size: medium;
 }
 
 footer > div {
@@ -250,12 +270,22 @@ footer a:visited:hover {
     font-size: medium;
     /* background-color: red; */
   }
+
+  section.text p {
+    font-size: medium;
+    /* color: green; */
+  }
 }
 
 @media (30em <= width < 50em) {
   h1 {
     font-size: large;
     /* background-color: orange; */
+  }
+
+  section.text p {
+    font-size: medium;
+    /* color: red; */
   }
 }
 
@@ -264,12 +294,21 @@ footer a:visited:hover {
     font-size: x-large;
     /* background-color: blue; */
   }
+
+  section.text p {
+    font-size: medium;
+    /* color: blue; */
+  }
 }
 
 @media (width >= 80em) {
   h1 {
     font-size: xx-large;
     /* background-color: green; */
+  }
+
+  section.text p {
+    font-size: large;
   }
 }
 
