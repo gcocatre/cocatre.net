@@ -27,7 +27,7 @@ nav {
   height: 2em;
   font-family: monospace;
   font-size: medium;
-  color: #444;
+  color: #999;
   cursor: pointer;
 }
 
@@ -151,3 +151,31 @@ div.smallPhoto img {
     background-color: orange;
   }
 } */
+
+@media (width < 30em) {
+  h1 {
+    font-size: medium;
+    /* background-color: red; */
+  }
+}
+
+@media (30em <= width < 50em) {
+  h1 {
+    font-size: large;
+    /* background-color: orange; */
+  }
+}
+
+@media (50em <= width < 80em) {
+  h1 {
+    font-size: x-large;
+    /* background-color: blue; */
+  }
+}
+
+@media (width >= 80em) {
+  h1 {
+    font-size: xx-large;
+    /* background-color: green; */
+  }
+}
