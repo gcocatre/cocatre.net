@@ -44,8 +44,8 @@ header {
   display: flex;
   align-items: center;
   justify-content: left;
-  margin: 1em;
-  gap: 5dvw;
+  margin: 2vw 2vw 5vh 2vw;
+  gap: 5vh 5vw;
 }
 
 h1 {
