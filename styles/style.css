@@ -1,4 +1,5 @@
 html {
+  -webkit-text-size-adjust: 100%;
   background-color: #000;
   color: #fff;
   font-family: Arial, Helvetica, sans-serif;
@@ -117,7 +118,7 @@ section#photoList {
 section.text {
   display: block;
   max-width: 90dvw;
-  margin: 5dvh 5dvw;
+  margin: 5vh 5vw;
   padding: 0 5vw;
 }
 
@@ -211,16 +212,23 @@ div.smallPhoto.mirror {
 }
 
 footer {
-  display: block;
+  display: flex;
+  flex-flow: column wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5ex 2em;
   margin: 5vh 2vw;
   background-color: transparent;
   color: #666;
+  font-family: monospace;
+  font-style: normal;
+  font-weight: normal;
   font-size: medium;
 }
 
-footer > div {
+/* footer > div {
   margin: 0 0 1.5ex 0;
-}
+} */
 
 footer address {
   display: flex;
@@ -229,14 +237,7 @@ footer address {
   justify-content: center;
   gap: 1.5ex 2em;
   margin: 0;
-}
-
-footer div {
-  text-align: center;
-  font-family: monospace;
   font-style: normal;
-  font-weight: normal;
-  font-size: medium;
 }
 
 footer a:link,
@@ -272,7 +273,7 @@ footer a:visited:hover {
   }
 
   section.text p {
-    font-size: medium;
+    font-size: 100%;
     /* color: green; */
   }
 }
@@ -284,7 +285,7 @@ footer a:visited:hover {
   }
 
   section.text p {
-    font-size: medium;
+    font-size: 110%;
     /* color: red; */
   }
 }
@@ -296,7 +297,7 @@ footer a:visited:hover {
   }
 
   section.text p {
-    font-size: medium;
+    font-size: 120%;
     /* color: blue; */
   }
 }
@@ -308,7 +309,8 @@ footer a:visited:hover {
   }
 
   section.text p {
-    font-size: large;
+    font-size: 130%;
+    /* color: green; */
   }
 }
 
