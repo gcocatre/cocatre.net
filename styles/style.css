@@ -179,3 +179,9 @@ div.smallPhoto img {
     /* background-color: green; */
   }
 }
+
+@media not (dynamic-range: high) {
+  #hdr::after {
+    content: " 🚫";
+  }
+}
