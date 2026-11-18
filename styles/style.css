@@ -140,6 +140,52 @@ div.smallPhoto img {
   max-height: 90dvh;
 }
 
+div.smallPhoto.mirror {
+  transform: rotateY(180deg);
+}
+
+footer {
+  display: block;
+  margin: 5vh 2vw;
+  background-color: transparent;
+  color: #666;
+}
+
+footer > div {
+  margin: 0 0 1.5ex 0;
+}
+
+footer address {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5ex 2em;
+  margin: 0;
+}
+
+footer div {
+  text-align: center;
+  font-family: monospace;
+  font-style: normal;
+  font-weight: normal;
+  font-size: medium;
+}
+
+footer a:link,
+footer a:visited {
+  background-color: transparent !important;
+  color: #999 !important;
+  text-decoration: none !important;
+}
+
+footer a:link:hover,
+footer a:visited:hover {
+  background-color: transparent !important;
+  color: #fff !important;
+  text-decoration: none !important;
+}
+
 /* @media screen and (max-aspect-ratio: 1) {
   html, body {
     background-color: blue;
