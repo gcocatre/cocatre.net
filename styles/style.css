@@ -169,6 +169,19 @@ section.text a:visited:hover {
   text-decoration: underline !important;
 }
 
+section.text a:link abbr,
+section.text a:visited abbr,
+section.text a:link:hover abbr,
+section.text a:visited:hover abbr,
+section.text a:link em,
+section.text a:visited em,
+section.text a:link:hover em,
+section.text a:visited:hover em {
+  background-color: inherit;
+  color: inherit;
+  text-decoration: inherit;
+}
+
 div.portrait-list,
 div.landscape-list {
     display: flex;
