@@ -82,6 +82,12 @@ nav {
   list-style-type: none;
   display: inline-flex;
   font-size: xx-large;
+  background-color: transparent;
+  color: #444;
+}
+
+#menu li.current span {
+  cursor: default !important;
 }
 
 #menu a:link,
@@ -114,6 +120,7 @@ h1 {
   font-family: monospace;
   font-size: medium;
   font-weight: normal;
+  /* line-height: 3ex; */
   margin: auto 0;
   padding: 0;
 }
@@ -294,7 +301,7 @@ div.small-photo img {
   max-height: 100svh;
 }
 
-div.small-photo.mirror {
+img.mirror {
   transform: rotateY(180deg);
 }
 
@@ -349,7 +356,7 @@ footer a:visited:hover {
   border: none;
   border-radius: 25%;
   font-weight: bold;
-  font-size: larger;
+  font-size: inherit;
   cursor: pointer;
   background-color: #222;
   color: #999;
