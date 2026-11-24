@@ -21,7 +21,8 @@
 		padding: 0;
 	}
 
-	.emWidth:after { content: "unknown"; }
+	.emWidth:after,
+	.exHeight:after { content: "unknown"; }
 	.orientation:after { content: "unknown"; }
 	.match:after { content: "none"; }
 	.compatible:after { content: "unknown"; }
@@ -4541,3 +4542,216 @@
 @media all and (min-width: 4094px) and (max-width: 4094.99px) { .pxWidth:after { content: "4094px"; } }
 @media all and (min-width: 4095px) and (max-width: 4095.99px) { .pxWidth:after { content: "4095px"; } }
 @media all and (min-width: 4096px) and (max-width: 4096.99px) { .pxWidth:after { content: "4096px"; } }
+
+
+
+
+
+
+
+
+
+
+
+
+/* height */
+@media all and (min-height: 1ex) and (max-height: 1.99ex) { .exHeight:after { content: "1ex"; } }
+@media all and (min-height: 2ex) and (max-height: 2.99ex) { .exHeight:after { content: "2ex"; } }
+@media all and (min-height: 3ex) and (max-height: 3.99ex) { .exHeight:after { content: "3ex"; } }
+@media all and (min-height: 4ex) and (max-height: 4.99ex) { .exHeight:after { content: "4ex"; } }
+@media all and (min-height: 5ex) and (max-height: 5.99ex) { .exHeight:after { content: "5ex"; } }
+@media all and (min-height: 6ex) and (max-height: 6.99ex) { .exHeight:after { content: "6ex"; } }
+@media all and (min-height: 7ex) and (max-height: 7.99ex) { .exHeight:after { content: "7ex"; } }
+@media all and (min-height: 8ex) and (max-height: 8.99ex) { .exHeight:after { content: "8ex"; } }
+@media all and (min-height: 9ex) and (max-height: 9.99ex) { .exHeight:after { content: "9ex"; } }
+@media all and (min-height: 10ex) and (max-height: 10.99ex) { .exHeight:after { content: "10ex"; } }
+@media all and (min-height: 11ex) and (max-height: 11.99ex) { .exHeight:after { content: "11ex"; } }
+@media all and (min-height: 12ex) and (max-height: 12.99ex) { .exHeight:after { content: "12ex"; } }
+@media all and (min-height: 13ex) and (max-height: 13.99ex) { .exHeight:after { content: "13ex"; } }
+@media all and (min-height: 14ex) and (max-height: 14.99ex) { .exHeight:after { content: "14ex"; } }
+@media all and (min-height: 15ex) and (max-height: 15.99ex) { .exHeight:after { content: "15ex"; } }
+@media all and (min-height: 16ex) and (max-height: 16.99ex) { .exHeight:after { content: "16ex"; } }
+@media all and (min-height: 17ex) and (max-height: 17.99ex) { .exHeight:after { content: "17ex"; } }
+@media all and (min-height: 18ex) and (max-height: 18.99ex) { .exHeight:after { content: "18ex"; } }
+@media all and (min-height: 19ex) and (max-height: 19.99ex) { .exHeight:after { content: "19ex"; } }
+@media all and (min-height: 20ex) and (max-height: 20.99ex) { .exHeight:after { content: "20ex"; } }
+@media all and (min-height: 21ex) and (max-height: 21.99ex) { .exHeight:after { content: "21ex"; } }
+@media all and (min-height: 22ex) and (max-height: 22.99ex) { .exHeight:after { content: "22ex"; } }
+@media all and (min-height: 23ex) and (max-height: 23.99ex) { .exHeight:after { content: "23ex"; } }
+@media all and (min-height: 24ex) and (max-height: 24.99ex) { .exHeight:after { content: "24ex"; } }
+@media all and (min-height: 25ex) and (max-height: 25.99ex) { .exHeight:after { content: "25ex"; } }
+@media all and (min-height: 26ex) and (max-height: 26.99ex) { .exHeight:after { content: "26ex"; } }
+@media all and (min-height: 27ex) and (max-height: 27.99ex) { .exHeight:after { content: "27ex"; } }
+@media all and (min-height: 28ex) and (max-height: 28.99ex) { .exHeight:after { content: "28ex"; } }
+@media all and (min-height: 29ex) and (max-height: 29.99ex) { .exHeight:after { content: "29ex"; } }
+@media all and (min-height: 30ex) and (max-height: 30.99ex) { .exHeight:after { content: "30ex"; } }
+@media all and (min-height: 31ex) and (max-height: 31.99ex) { .exHeight:after { content: "31ex"; } }
+@media all and (min-height: 32ex) and (max-height: 32.99ex) { .exHeight:after { content: "32ex"; } }
+@media all and (min-height: 33ex) and (max-height: 33.99ex) { .exHeight:after { content: "33ex"; } }
+@media all and (min-height: 34ex) and (max-height: 34.99ex) { .exHeight:after { content: "34ex"; } }
+@media all and (min-height: 35ex) and (max-height: 35.99ex) { .exHeight:after { content: "35ex"; } }
+@media all and (min-height: 36ex) and (max-height: 36.99ex) { .exHeight:after { content: "36ex"; } }
+@media all and (min-height: 37ex) and (max-height: 37.99ex) { .exHeight:after { content: "37ex"; } }
+@media all and (min-height: 38ex) and (max-height: 38.99ex) { .exHeight:after { content: "38ex"; } }
+@media all and (min-height: 39ex) and (max-height: 39.99ex) { .exHeight:after { content: "39ex"; } }
+@media all and (min-height: 40ex) and (max-height: 40.99ex) { .exHeight:after { content: "40ex"; } }
+@media all and (min-height: 41ex) and (max-height: 41.99ex) { .exHeight:after { content: "41ex"; } }
+@media all and (min-height: 42ex) and (max-height: 42.99ex) { .exHeight:after { content: "42ex"; } }
+@media all and (min-height: 43ex) and (max-height: 43.99ex) { .exHeight:after { content: "43ex"; } }
+@media all and (min-height: 44ex) and (max-height: 44.99ex) { .exHeight:after { content: "44ex"; } }
+@media all and (min-height: 45ex) and (max-height: 45.99ex) { .exHeight:after { content: "45ex"; } }
+@media all and (min-height: 46ex) and (max-height: 46.99ex) { .exHeight:after { content: "46ex"; } }
+@media all and (min-height: 47ex) and (max-height: 47.99ex) { .exHeight:after { content: "47ex"; } }
+@media all and (min-height: 48ex) and (max-height: 48.99ex) { .exHeight:after { content: "48ex"; } }
+@media all and (min-height: 49ex) and (max-height: 49.99ex) { .exHeight:after { content: "49ex"; } }
+@media all and (min-height: 50ex) and (max-height: 50.99ex) { .exHeight:after { content: "50ex"; } }
+@media all and (min-height: 51ex) and (max-height: 51.99ex) { .exHeight:after { content: "51ex"; } }
+@media all and (min-height: 52ex) and (max-height: 52.99ex) { .exHeight:after { content: "52ex"; } }
+@media all and (min-height: 53ex) and (max-height: 53.99ex) { .exHeight:after { content: "53ex"; } }
+@media all and (min-height: 54ex) and (max-height: 54.99ex) { .exHeight:after { content: "54ex"; } }
+@media all and (min-height: 55ex) and (max-height: 55.99ex) { .exHeight:after { content: "55ex"; } }
+@media all and (min-height: 56ex) and (max-height: 56.99ex) { .exHeight:after { content: "56ex"; } }
+@media all and (min-height: 57ex) and (max-height: 57.99ex) { .exHeight:after { content: "57ex"; } }
+@media all and (min-height: 58ex) and (max-height: 58.99ex) { .exHeight:after { content: "58ex"; } }
+@media all and (min-height: 59ex) and (max-height: 59.99ex) { .exHeight:after { content: "59ex"; } }
+@media all and (min-height: 60ex) and (max-height: 60.99ex) { .exHeight:after { content: "60ex"; } }
+@media all and (min-height: 61ex) and (max-height: 61.99ex) { .exHeight:after { content: "61ex"; } }
+@media all and (min-height: 62ex) and (max-height: 62.99ex) { .exHeight:after { content: "62ex"; } }
+@media all and (min-height: 63ex) and (max-height: 63.99ex) { .exHeight:after { content: "63ex"; } }
+@media all and (min-height: 64ex) and (max-height: 64.99ex) { .exHeight:after { content: "64ex"; } }
+@media all and (min-height: 65ex) and (max-height: 65.99ex) { .exHeight:after { content: "65ex"; } }
+@media all and (min-height: 66ex) and (max-height: 66.99ex) { .exHeight:after { content: "66ex"; } }
+@media all and (min-height: 67ex) and (max-height: 67.99ex) { .exHeight:after { content: "67ex"; } }
+@media all and (min-height: 68ex) and (max-height: 68.99ex) { .exHeight:after { content: "68ex"; } }
+@media all and (min-height: 69ex) and (max-height: 69.99ex) { .exHeight:after { content: "69ex"; } }
+@media all and (min-height: 70ex) and (max-height: 70.99ex) { .exHeight:after { content: "70ex"; } }
+@media all and (min-height: 71ex) and (max-height: 71.99ex) { .exHeight:after { content: "71ex"; } }
+@media all and (min-height: 72ex) and (max-height: 72.99ex) { .exHeight:after { content: "72ex"; } }
+@media all and (min-height: 73ex) and (max-height: 73.99ex) { .exHeight:after { content: "73ex"; } }
+@media all and (min-height: 74ex) and (max-height: 74.99ex) { .exHeight:after { content: "74ex"; } }
+@media all and (min-height: 75ex) and (max-height: 75.99ex) { .exHeight:after { content: "75ex"; } }
+@media all and (min-height: 76ex) and (max-height: 76.99ex) { .exHeight:after { content: "76ex"; } }
+@media all and (min-height: 77ex) and (max-height: 77.99ex) { .exHeight:after { content: "77ex"; } }
+@media all and (min-height: 78ex) and (max-height: 78.99ex) { .exHeight:after { content: "78ex"; } }
+@media all and (min-height: 79ex) and (max-height: 79.99ex) { .exHeight:after { content: "79ex"; } }
+@media all and (min-height: 80ex) and (max-height: 80.99ex) { .exHeight:after { content: "80ex"; } }
+@media all and (min-height: 81ex) and (max-height: 81.99ex) { .exHeight:after { content: "81ex"; } }
+@media all and (min-height: 82ex) and (max-height: 82.99ex) { .exHeight:after { content: "82ex"; } }
+@media all and (min-height: 83ex) and (max-height: 83.99ex) { .exHeight:after { content: "83ex"; } }
+@media all and (min-height: 84ex) and (max-height: 84.99ex) { .exHeight:after { content: "84ex"; } }
+@media all and (min-height: 85ex) and (max-height: 85.99ex) { .exHeight:after { content: "85ex"; } }
+@media all and (min-height: 86ex) and (max-height: 86.99ex) { .exHeight:after { content: "86ex"; } }
+@media all and (min-height: 87ex) and (max-height: 87.99ex) { .exHeight:after { content: "87ex"; } }
+@media all and (min-height: 88ex) and (max-height: 88.99ex) { .exHeight:after { content: "88ex"; } }
+@media all and (min-height: 89ex) and (max-height: 89.99ex) { .exHeight:after { content: "89ex"; } }
+@media all and (min-height: 90ex) and (max-height: 90.99ex) { .exHeight:after { content: "90ex"; } }
+@media all and (min-height: 91ex) and (max-height: 91.99ex) { .exHeight:after { content: "91ex"; } }
+@media all and (min-height: 92ex) and (max-height: 92.99ex) { .exHeight:after { content: "92ex"; } }
+@media all and (min-height: 93ex) and (max-height: 93.99ex) { .exHeight:after { content: "93ex"; } }
+@media all and (min-height: 94ex) and (max-height: 94.99ex) { .exHeight:after { content: "94ex"; } }
+@media all and (min-height: 95ex) and (max-height: 95.99ex) { .exHeight:after { content: "95ex"; } }
+@media all and (min-height: 96ex) and (max-height: 96.99ex) { .exHeight:after { content: "96ex"; } }
+@media all and (min-height: 97ex) and (max-height: 97.99ex) { .exHeight:after { content: "97ex"; } }
+@media all and (min-height: 98ex) and (max-height: 98.99ex) { .exHeight:after { content: "98ex"; } }
+@media all and (min-height: 99ex) and (max-height: 99.99ex) { .exHeight:after { content: "99ex"; } }
+@media all and (min-height: 100ex) and (max-height: 100.99ex) { .exHeight:after { content: "100ex"; } }
+@media all and (min-height: 101ex) and (max-height: 101.99ex) { .exHeight:after { content: "101ex"; } }
+@media all and (min-height: 102ex) and (max-height: 102.99ex) { .exHeight:after { content: "102ex"; } }
+@media all and (min-height: 103ex) and (max-height: 103.99ex) { .exHeight:after { content: "103ex"; } }
+@media all and (min-height: 104ex) and (max-height: 104.99ex) { .exHeight:after { content: "104ex"; } }
+@media all and (min-height: 105ex) and (max-height: 105.99ex) { .exHeight:after { content: "105ex"; } }
+@media all and (min-height: 106ex) and (max-height: 106.99ex) { .exHeight:after { content: "106ex"; } }
+@media all and (min-height: 107ex) and (max-height: 107.99ex) { .exHeight:after { content: "107ex"; } }
+@media all and (min-height: 108ex) and (max-height: 108.99ex) { .exHeight:after { content: "108ex"; } }
+@media all and (min-height: 109ex) and (max-height: 109.99ex) { .exHeight:after { content: "109ex"; } }
+@media all and (min-height: 110ex) and (max-height: 110.99ex) { .exHeight:after { content: "110ex"; } }
+@media all and (min-height: 111ex) and (max-height: 111.99ex) { .exHeight:after { content: "111ex"; } }
+@media all and (min-height: 112ex) and (max-height: 112.99ex) { .exHeight:after { content: "112ex"; } }
+@media all and (min-height: 113ex) and (max-height: 113.99ex) { .exHeight:after { content: "113ex"; } }
+@media all and (min-height: 114ex) and (max-height: 114.99ex) { .exHeight:after { content: "114ex"; } }
+@media all and (min-height: 115ex) and (max-height: 115.99ex) { .exHeight:after { content: "115ex"; } }
+@media all and (min-height: 116ex) and (max-height: 116.99ex) { .exHeight:after { content: "116ex"; } }
+@media all and (min-height: 117ex) and (max-height: 117.99ex) { .exHeight:after { content: "117ex"; } }
+@media all and (min-height: 118ex) and (max-height: 118.99ex) { .exHeight:after { content: "118ex"; } }
+@media all and (min-height: 119ex) and (max-height: 119.99ex) { .exHeight:after { content: "119ex"; } }
+@media all and (min-height: 120ex) and (max-height: 120.99ex) { .exHeight:after { content: "120ex"; } }
+@media all and (min-height: 121ex) and (max-height: 121.99ex) { .exHeight:after { content: "121ex"; } }
+@media all and (min-height: 122ex) and (max-height: 122.99ex) { .exHeight:after { content: "122ex"; } }
+@media all and (min-height: 123ex) and (max-height: 123.99ex) { .exHeight:after { content: "123ex"; } }
+@media all and (min-height: 124ex) and (max-height: 124.99ex) { .exHeight:after { content: "124ex"; } }
+@media all and (min-height: 125ex) and (max-height: 125.99ex) { .exHeight:after { content: "125ex"; } }
+@media all and (min-height: 126ex) and (max-height: 126.99ex) { .exHeight:after { content: "126ex"; } }
+@media all and (min-height: 127ex) and (max-height: 127.99ex) { .exHeight:after { content: "127ex"; } }
+@media all and (min-height: 128ex) and (max-height: 128.99ex) { .exHeight:after { content: "128ex"; } }
+@media all and (min-height: 129ex) and (max-height: 129.99ex) { .exHeight:after { content: "129ex"; } }
+@media all and (min-height: 130ex) and (max-height: 130.99ex) { .exHeight:after { content: "130ex"; } }
+@media all and (min-height: 131ex) and (max-height: 131.99ex) { .exHeight:after { content: "131ex"; } }
+@media all and (min-height: 132ex) and (max-height: 132.99ex) { .exHeight:after { content: "132ex"; } }
+@media all and (min-height: 133ex) and (max-height: 133.99ex) { .exHeight:after { content: "133ex"; } }
+@media all and (min-height: 134ex) and (max-height: 134.99ex) { .exHeight:after { content: "134ex"; } }
+@media all and (min-height: 135ex) and (max-height: 135.99ex) { .exHeight:after { content: "135ex"; } }
+@media all and (min-height: 136ex) and (max-height: 136.99ex) { .exHeight:after { content: "136ex"; } }
+@media all and (min-height: 137ex) and (max-height: 137.99ex) { .exHeight:after { content: "137ex"; } }
+@media all and (min-height: 138ex) and (max-height: 138.99ex) { .exHeight:after { content: "138ex"; } }
+@media all and (min-height: 139ex) and (max-height: 139.99ex) { .exHeight:after { content: "139ex"; } }
+@media all and (min-height: 140ex) and (max-height: 140.99ex) { .exHeight:after { content: "140ex"; } }
+@media all and (min-height: 141ex) and (max-height: 141.99ex) { .exHeight:after { content: "141ex"; } }
+@media all and (min-height: 142ex) and (max-height: 142.99ex) { .exHeight:after { content: "142ex"; } }
+@media all and (min-height: 143ex) and (max-height: 143.99ex) { .exHeight:after { content: "143ex"; } }
+@media all and (min-height: 144ex) and (max-height: 144.99ex) { .exHeight:after { content: "144ex"; } }
+@media all and (min-height: 145ex) and (max-height: 145.99ex) { .exHeight:after { content: "145ex"; } }
+@media all and (min-height: 146ex) and (max-height: 146.99ex) { .exHeight:after { content: "146ex"; } }
+@media all and (min-height: 147ex) and (max-height: 147.99ex) { .exHeight:after { content: "147ex"; } }
+@media all and (min-height: 148ex) and (max-height: 148.99ex) { .exHeight:after { content: "148ex"; } }
+@media all and (min-height: 149ex) and (max-height: 149.99ex) { .exHeight:after { content: "149ex"; } }
+@media all and (min-height: 150ex) and (max-height: 150.99ex) { .exHeight:after { content: "150ex"; } }
+@media all and (min-height: 151ex) and (max-height: 151.99ex) { .exHeight:after { content: "151ex"; } }
+@media all and (min-height: 152ex) and (max-height: 152.99ex) { .exHeight:after { content: "152ex"; } }
+@media all and (min-height: 153ex) and (max-height: 153.99ex) { .exHeight:after { content: "153ex"; } }
+@media all and (min-height: 154ex) and (max-height: 154.99ex) { .exHeight:after { content: "154ex"; } }
+@media all and (min-height: 155ex) and (max-height: 155.99ex) { .exHeight:after { content: "155ex"; } }
+@media all and (min-height: 156ex) and (max-height: 156.99ex) { .exHeight:after { content: "156ex"; } }
+@media all and (min-height: 157ex) and (max-height: 157.99ex) { .exHeight:after { content: "157ex"; } }
+@media all and (min-height: 158ex) and (max-height: 158.99ex) { .exHeight:after { content: "158ex"; } }
+@media all and (min-height: 159ex) and (max-height: 159.99ex) { .exHeight:after { content: "159ex"; } }
+@media all and (min-height: 160ex) and (max-height: 160.99ex) { .exHeight:after { content: "160ex"; } }
+@media all and (min-height: 161ex) and (max-height: 161.99ex) { .exHeight:after { content: "161ex"; } }
+@media all and (min-height: 162ex) and (max-height: 162.99ex) { .exHeight:after { content: "162ex"; } }
+@media all and (min-height: 163ex) and (max-height: 163.99ex) { .exHeight:after { content: "163ex"; } }
+@media all and (min-height: 164ex) and (max-height: 164.99ex) { .exHeight:after { content: "164ex"; } }
+@media all and (min-height: 165ex) and (max-height: 165.99ex) { .exHeight:after { content: "165ex"; } }
+@media all and (min-height: 166ex) and (max-height: 166.99ex) { .exHeight:after { content: "166ex"; } }
+@media all and (min-height: 167ex) and (max-height: 167.99ex) { .exHeight:after { content: "167ex"; } }
+@media all and (min-height: 168ex) and (max-height: 168.99ex) { .exHeight:after { content: "168ex"; } }
+@media all and (min-height: 169ex) and (max-height: 169.99ex) { .exHeight:after { content: "169ex"; } }
+@media all and (min-height: 170ex) and (max-height: 170.99ex) { .exHeight:after { content: "170ex"; } }
+@media all and (min-height: 171ex) and (max-height: 171.99ex) { .exHeight:after { content: "171ex"; } }
+@media all and (min-height: 172ex) and (max-height: 172.99ex) { .exHeight:after { content: "172ex"; } }
+@media all and (min-height: 173ex) and (max-height: 173.99ex) { .exHeight:after { content: "173ex"; } }
+@media all and (min-height: 174ex) and (max-height: 174.99ex) { .exHeight:after { content: "174ex"; } }
+@media all and (min-height: 175ex) and (max-height: 175.99ex) { .exHeight:after { content: "175ex"; } }
+@media all and (min-height: 176ex) and (max-height: 176.99ex) { .exHeight:after { content: "176ex"; } }
+@media all and (min-height: 177ex) and (max-height: 177.99ex) { .exHeight:after { content: "177ex"; } }
+@media all and (min-height: 178ex) and (max-height: 178.99ex) { .exHeight:after { content: "178ex"; } }
+@media all and (min-height: 179ex) and (max-height: 179.99ex) { .exHeight:after { content: "179ex"; } }
+@media all and (min-height: 180ex) and (max-height: 180.99ex) { .exHeight:after { content: "180ex"; } }
+@media all and (min-height: 181ex) and (max-height: 181.99ex) { .exHeight:after { content: "181ex"; } }
+@media all and (min-height: 182ex) and (max-height: 182.99ex) { .exHeight:after { content: "182ex"; } }
+@media all and (min-height: 183ex) and (max-height: 183.99ex) { .exHeight:after { content: "183ex"; } }
+@media all and (min-height: 184ex) and (max-height: 184.99ex) { .exHeight:after { content: "184ex"; } }
+@media all and (min-height: 185ex) and (max-height: 185.99ex) { .exHeight:after { content: "185ex"; } }
+@media all and (min-height: 186ex) and (max-height: 186.99ex) { .exHeight:after { content: "186ex"; } }
+@media all and (min-height: 187ex) and (max-height: 187.99ex) { .exHeight:after { content: "187ex"; } }
+@media all and (min-height: 188ex) and (max-height: 188.99ex) { .exHeight:after { content: "188ex"; } }
+@media all and (min-height: 189ex) and (max-height: 189.99ex) { .exHeight:after { content: "189ex"; } }
+@media all and (min-height: 190ex) and (max-height: 190.99ex) { .exHeight:after { content: "190ex"; } }
+@media all and (min-height: 191ex) and (max-height: 191.99ex) { .exHeight:after { content: "191ex"; } }
+@media all and (min-height: 192ex) and (max-height: 192.99ex) { .exHeight:after { content: "192ex"; } }
+@media all and (min-height: 193ex) and (max-height: 193.99ex) { .exHeight:after { content: "193ex"; } }
+@media all and (min-height: 194ex) and (max-height: 194.99ex) { .exHeight:after { content: "194ex"; } }
+@media all and (min-height: 195ex) and (max-height: 195.99ex) { .exHeight:after { content: "195ex"; } }
+@media all and (min-height: 196ex) and (max-height: 196.99ex) { .exHeight:after { content: "196ex"; } }
+@media all and (min-height: 197ex) and (max-height: 197.99ex) { .exHeight:after { content: "197ex"; } }
+@media all and (min-height: 198ex) and (max-height: 198.99ex) { .exHeight:after { content: "198ex"; } }
+@media all and (min-height: 199ex) and (max-height: 199.99ex) { .exHeight:after { content: "199ex"; } }
+@media all and (min-height: 200ex) { .exHeight:after { content: "200ex and more"; } }
