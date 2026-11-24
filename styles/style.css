@@ -348,7 +348,7 @@ footer a:visited {
 footer a:link:hover,
 footer a:visited:hover {
   background-color: transparent !important;
-  color: #fff !important;
+  color: #39f !important;
   text-decoration: none !important;
 }
 
@@ -363,7 +363,7 @@ footer a:visited:hover {
 }
 
 #page-top:hover {
-  background-color: #444;
+  background-color: #39f;
   color: #fff;
 }
 
