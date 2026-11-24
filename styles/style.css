@@ -74,17 +74,17 @@ nav {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 5vh 5vw;
+  gap: 3ex 2vw;
   width: 90vw;
   height: 90vh;
-  margin: 5vh 5vw;
+  margin: 2vh 2vw;
   padding: 0;
 }
 
 #menu li {
   list-style-type: none;
   display: inline-flex;
-  font-size: xx-large;
+  font-size: x-large;
   background-color: transparent;
   color: #444;
 }
@@ -444,6 +444,26 @@ footer a:visited:hover {
   section.text p {
     font-size: 130%;
     /* color: green; */
+  }
+}
+
+/* @media (height < 50ex) {
+  #menu li {
+    font-size: medium;
+  }
+} */
+
+@media (height < 50ex) {
+  #menu li {
+    font-size: medium;
+    background-color: blue;
+  }
+}
+
+@media (height > 90ex) {
+  #menu li {
+    font-size: xx-large;
+    background-color: red;
   }
 }
 

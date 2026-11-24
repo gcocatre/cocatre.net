@@ -2,6 +2,10 @@
 	html {
 		margin: 0;
 		padding: 0;
+		font-family: monospace;
+  	font-size: medium;
+		font-weight: normal;
+		font-style: normal;
 	}
 
 	body {
@@ -9,10 +13,6 @@
 		padding: 0;
 		background-color: #fff;
 		color: #444;
-		font-family: sans-serif;
-		font-weight: normal;
-		font-style: normal;
-		font-size: 85%;
 		-webkit-text-size-adjust: 100%; /* prevent iPhones from scaling text when in landscape mode */
 	}
 
