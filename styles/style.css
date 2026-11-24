@@ -325,6 +325,7 @@ footer {
   font-style: normal;
   font-weight: normal;
   font-size: medium;
+  cursor: default;
 }
 
 /* footer > div {
