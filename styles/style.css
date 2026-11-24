@@ -273,6 +273,21 @@ footer a:visited:hover {
   text-decoration: none !important;
 }
 
+#page-top {
+  border: none;
+  border-radius: 25%;
+  font-weight: bold;
+  font-size: larger;
+  cursor: pointer;
+  background-color: #222;
+  color: #999;
+}
+
+#page-top:hover {
+  background-color: #444;
+  color: #fff;
+}
+
 /* @media screen and (max-aspect-ratio: 1) {
   html, body {
     background-color: blue;
