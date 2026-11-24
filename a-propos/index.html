@@ -12,11 +12,21 @@
   <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles/style.css" />
-  <!-- <script src="/scripts/script.js" defer></script> -->
+  <script src="/scripts/script.js"></script>
 </head>
 
 <body>
-  <!-- <nav><span>≡</span></nav> -->
+  <nav>
+    <button id="menu-button" onclick="showMenu()">≡</button>
+    <div id="menu" onclick="hideMenu()">
+      <ul>
+        <li><a href="/"><span class="nobreak">Accueil</span></a></li>
+        <li><a href="/concerts/"><span class="nobreak">Concerts</span></a></li>
+        <li><a href="/portraits/"><span class="nobreak">Portraits</span></a></li>
+        <li><a href="mailto:contact@cocatre.net"><span class="nobreak">Contact</span></a></li>
+      </ul>
+    </div>
+  </nav>
   <header>
     <div id="avatar"><a href="/"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar"></a></div>
     <h1><a href="/"><span id="author" class="nobreak">Guillaume&nbsp;Cocatre‑Zilgien</span><br><span class="nobreak">Photographie <abbr class="hdr" title="High Dynamic Range" lang="en">HDR</abbr></span></a></h1>

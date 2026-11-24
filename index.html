@@ -16,7 +16,17 @@
 </head>
 
 <body id="top">
-  <!-- <nav><span>≡</span></nav> -->
+  <nav>
+    <button id="menu-button" onclick="showMenu()">≡</button>
+    <div id="menu" onclick="hideMenu()">
+      <ul>
+        <li><a href="/a-propos/"><span class="nobreak">À Propos</span></a></li>
+        <li><a href="/concerts/"><span class="nobreak">Concerts</span></a></li>
+        <li><a href="/portraits/"><span class="nobreak">Portraits</span></a></li>
+        <li><a href="mailto:contact@cocatre.net"><span class="nobreak">Contact</span></a></li>
+      </ul>
+    </div>
+  </nav>
   <header>
     <div id="avatar"><a href="/a-propos/"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar"></a></div>
     <h1><a href="/a-propos/"><span id="author" class="nobreak">Guillaume&nbsp;Cocatre‑Zilgien</span><br><span class="nobreak">Photographie <abbr class="hdr" title="High Dynamic Range" lang="en">HDR</abbr></span></a></h1>
