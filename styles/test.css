@@ -1,0 +1,20 @@
+@media all {
+  html {
+		-webkit-text-size-adjust: 100%;
+  	-ms-text-size-adjust: 100%;
+		margin: 0;
+		padding: 0;
+		font-family: monospace;
+  	font-size: 2em;
+		font-weight: normal;
+		font-style: normal;
+		line-height: 2.2rcap;
+	}
+
+	body {
+		margin: 0;
+		padding: 0;
+		background-color: #fff;
+		color: #444;
+	}
+}
