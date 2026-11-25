@@ -17,6 +17,43 @@ body {
   color: #fff;
 }
 
+a:link,
+a:visited {
+  border: none;
+  background-color: transparent;
+  color: #999;
+  text-decoration: none;
+}
+
+a:link:hover,
+a:visited:hover {
+  border: none;
+  background-color: transparent;
+  color: #39f;
+  text-decoration: none;
+}
+
+abbr {
+  text-decoration: none;
+  cursor: help;
+}
+
+em {
+  font-style: italic;
+}
+
+img.mirror {
+  transform: rotateY(180deg);
+}
+
+.black-and-white {
+  filter: grayscale(100%) !important;
+}
+
+.nobreak {
+  white-space: preserve nowrap;
+}
+
 nav {
   display: flex;
   flex-direction: row;
@@ -32,79 +69,75 @@ nav {
   width: 10vw;
   height: 10vw;
   background-color: transparent;
-}
 
-#menu-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 100%;
-  margin: 0;
-  padding: 0;
-  border: none;
-  font-weight: bold;
-  cursor: pointer;
-  background-color: transparent;
-  color: #999;
-}
+  #menu-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: transparent;
+    color: #999;
+  }
 
-#menu-button:hover {
-  background-color: transparent;
-  color: #fff;
-}
+  #menu-button:hover {
+    background-color: transparent;
+    color: #fff;
+  }
 
-#menu {
-  z-index: 99;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  margin: 0;
-  padding: 0;
-  visibility: hidden;
-  background-color: rgb(0 0 0 / 60%);
-  backdrop-filter: blur(5px);
-}
+  #menu {
+    z-index: 99;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    visibility: hidden;
+    background-color: rgb(0 0 0 / 60%);
+    backdrop-filter: blur(5px);
+  }
 
-#menu ul {
-  display: flex;
-  flex-direction: column;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 3ex 2vw;
-  width: 90vw;
-  height: 90vh;
-  margin: 2vh 2vw;
-  padding: 0;
-}
+  #menu ul {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 3ex 2vw;
+    width: 90vw;
+    height: 90vh;
+    margin: 2vh 2vw;
+    padding: 0;
+  }
 
-#menu li {
-  list-style-type: none;
-  display: inline-flex;
-  font-size: x-large;
-  background-color: transparent;
-  color: #444;
-}
+  #menu li {
+    list-style-type: none;
+    display: inline-flex;
+    font-size: x-large;
+    background-color: transparent;
+    color: #444;
+  }
 
-#menu li.current span {
-  cursor: default !important;
-}
+  #menu li.current span {
+    cursor: default !important;
+  }
 
-#menu a:link,
-#menu a:visited {
-  background-color: transparent;
-  color: #fff;
-  text-decoration: none !important;
-}
+  #menu a:link,
+  #menu a:visited {
+    color: #fff !important;
+  }
 
-#menu a:link:hover,
-#menu a:visited:hover {
-  background-color: transparent;
-  color: #39f;
-  text-decoration: none !important;
+  #menu a:link:hover,
+  #menu a:visited:hover {
+    color: #39f !important;
+  }
 }
 
 header {
@@ -114,76 +147,62 @@ header {
   justify-content: left;
   margin: 2vw 2vw 5vh 2vw;
   gap: 5vh 5vw;
-}
 
-h1 {
-  display: block;
-  color: #999;
-  text-align: left;
-  font-family: monospace;
-  font-size: medium;
-  font-weight: normal;
-  /* line-height: 3ex; */
-  margin: auto 0;
-  padding: 0;
-}
+  #avatar {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: none;
+    width: 10vw;
+    height: auto;
+    border-radius: 50%;
+    overflow: hidden;
+  }
 
-abbr {
-  text-decoration: none;
-  cursor: help;
-  color: #fff;
-}
+  #avatar img {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: none;
+    width: 100%;
+    height: 100%;
+  }
 
-header a:link,
-header a:visited {
-  color: #999;
-  text-decoration: none;
-  border: none;
-}
+  h1 {
+    display: block;
+    color: #999;
+    text-align: left;
+    font-family: monospace;
+    font-size: medium;
+    font-weight: normal;
+    /* line-height: 3ex; */
+    margin: auto 0;
+    padding: 0;
+  }
 
-header a:link:hover,
-header a:visited:hover {
-  color: #fff;
-  text-decoration: none;
-  border: none;
-}
+  abbr {
+    color: #fff;
+  }
 
-header a:link #author,
-header a:visited #author {
-  color: #999;
-  text-decoration: none;
-  border: none;
-}
+  a:link,
+  a:visited {
+    color: #999 !important;
+  }
 
-header a:link:hover #author,
-header a:visited:hover #author {
-  color: #39f;
-  text-decoration: none;
-  border: none;
-}
+  a:link:hover,
+  a:visited:hover {
+    color: #fff !important;
+  }
 
-.nobreak {
-  white-space: preserve nowrap;
-}
+  a:link #author,
+  a:visited #author {
+    color: #999 !important;
+  }
 
-#avatar {
-  display: block;
-  margin: 0;
-  padding: 0;
-  border: none;
-  width: 10vw;
-  height: auto;
-  border-radius: 50%;
-  overflow: hidden;
-}
-
-#avatar img {
-  display: block;
-  margin: 0;
-  padding: 0;
-  border: none;
-  width: 100%;
-  height: 100%;
+  a:link:hover #author,
+  a:visited:hover #author {
+    color: #39f !important;
+  }
 }
 
 section#photo-list {
@@ -197,6 +216,46 @@ section#photo-list {
   /* margin: 5dvh 5dvw; */
   margin: 0;
   padding: 0;
+
+  div.portrait-list,
+  div.landscape-list {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 5svw 5svw;
+      margin: 5svw 0 0 0;
+      padding: 0;
+      width: 100%;
+      max-width: 100%;
+  }
+
+  div.small-photo {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: none;
+    max-width: 100svw;
+    max-height: 100svh;
+  }
+
+  div.small-photo.portrait img {
+    width: 100%;
+    height: auto;
+  }
+
+  div.small-photo.landscape img {
+    width: auto;
+    height: 100%;
+  }
+
+  div.small-photo img {
+    display: block;
+    margin: auto;
+    max-width: 100svw;
+    max-height: 100svh;
+  }
 }
 
 section.text {
@@ -204,112 +263,46 @@ section.text {
   max-width: 90dvw;
   margin: 5vh 5vw;
   padding: 0 5vw;
-}
+  column-width: 30em;
+  column-gap: 5em;
+  column-rule: thin solid #444;
 
-section.text p {
-  line-height: 2em;
-  font-size: medium;
-  font-family: monospace;
-  text-align: justify;
-  text-indent: 5em;
-}
+  p {
+    margin: 0 0 2em 0;
+    line-height: 2em;
+    font-size: 1rem;
+    font-family: monospace;
+    text-align: justify;
+    text-indent: 5em;
+  }
 
-section.text p.back {
-  text-indent: unset;
-  text-align: right;
-}
+  p.back {
+    text-indent: unset;
+    text-align: right;
+  }
 
-/* section.text p.back span.back {
-  background-color: transparent !important;
-  color: #39f !important;
-  text-decoration: none !important;
-  cursor: pointer !important;
-}
+  a:link,
+  a:visited {
+    color: #39f !important;
+  }
 
-section.text p.back span.back:hover {
-  background-color: transparent !important;
-  color: #39f !important;
-  text-decoration: underline !important;
-  cursor: pointer !important;
-} */
+  a:link:hover,
+  a:visited:hover {
+    color: #39f !important;
+  }
 
-section.text em {
-  font-style: italic;
-}
-
-section.text a:link,
-section.text a:visited {
-  background-color: transparent !important;
-  color: #39f !important;
-  text-decoration: none !important;
-}
-
-section.text a:link:hover,
-section.text a:visited:hover {
-  background-color: transparent !important;
-  color: #39f !important;
-  text-decoration: underline !important;
-}
-
-section.text a:link abbr,
-section.text a:visited abbr,
-section.text a:link:hover abbr,
-section.text a:visited:hover abbr,
-section.text a:link em,
-section.text a:visited em,
-section.text a:link:hover em,
-section.text a:visited:hover em {
-  background-color: inherit;
-  color: inherit;
-  text-decoration: inherit;
-}
-
-div.portrait-list,
-div.landscape-list {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 5svw 5svw;
-    margin: 5svw 0 0 0;
-    padding: 0;
-    width: 100%;
-    max-width: 100%;
-}
-
-div.small-photo {
-  display: block;
-  margin: 0;
-  padding: 0;
-  border: none;
-  max-width: 100svw;
-  max-height: 100svh;
-}
-
-div.small-photo.portrait img {
-  width: 100%;
-  height: auto;
-}
-
-div.small-photo.landscape img {
-  width: auto;
-  height: 100%;
-}
-
-div.small-photo img {
-  display: block;
-  margin: auto;
-  max-width: 100svw;
-  max-height: 100svh;
-}
-
-img.mirror {
-  transform: rotateY(180deg);
-}
-
-.black-and-white {
-  filter: grayscale(100%) !important;
+  a:link abbr,
+  a:visited abbr,
+  a:link:hover abbr,
+  a:visited:hover abbr,
+  a:link em,
+  a:visited em,
+  a:link:hover em,
+  a:visited:hover em {
+    background-color: inherit;
+    color: inherit;
+    text-decoration: inherit;
+  }
 }
 
 footer {
@@ -324,51 +317,40 @@ footer {
   font-family: monospace;
   font-style: normal;
   font-weight: normal;
-  font-size: medium;
+  font-size: 1rem;
   cursor: default;
+
+  address {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2ex 2em;
+    margin: 0;
+    font-style: normal;
+  }
+
+  #page-top-button {
+    border: none;
+    border-radius: 25%;
+    font-weight: bold;
+    font-size: inherit;
+    cursor: pointer;
+    background-color: #222;
+    color: #999;
+  }
+
+  #page-top-button:hover {
+    background-color: #39f;
+    color: #fff;
+  }
 }
 
-/* footer > div {
-  margin: 0 0 1.5ex 0;
-} */
-
-footer address {
-  display: flex;
-  flex-flow: row wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 2ex 2em;
-  margin: 0;
-  font-style: normal;
-}
-
-footer a:link,
-footer a:visited {
-  background-color: transparent !important;
-  color: #999 !important;
-  text-decoration: none !important;
-}
-
-footer a:link:hover,
-footer a:visited:hover {
-  background-color: transparent !important;
-  color: #39f !important;
-  text-decoration: none !important;
-}
-
-#page-top-button {
-  border: none;
-  border-radius: 25%;
-  font-weight: bold;
-  font-size: inherit;
-  cursor: pointer;
-  background-color: #222;
-  color: #999;
-}
-
-#page-top-button:hover {
-  background-color: #39f;
-  color: #fff;
+@media not (dynamic-range: high) {
+  abbr.hdr {
+    color: red;
+    text-decoration: line-through;
+  }
 }
 
 /* @media screen and (max-aspect-ratio: 1) {
@@ -383,97 +365,69 @@ footer a:visited:hover {
   }
 } */
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
 @media (width < 30em) {
   h1 {
     font-size: medium;
-    /* background-color: red; */
   }
 
   #menu-button {
     font-size: large;
-  }
-
-  section.text p {
-    font-size: 100%;
-    /* color: green; */
   }
 }
 
 @media (30em <= width < 50em) {
   h1 {
     font-size: large;
-    /* background-color: orange; */
   }
 
   #menu-button {
     font-size: x-large;
-  }
-
-  section.text p {
-    font-size: 110%;
-    /* color: red; */
   }
 }
 
 @media (50em <= width < 80em) {
   h1 {
     font-size: x-large;
-    /* background-color: blue; */
   }
 
   #menu-button {
     font-size: xx-large;
-  }
-
-  section.text p {
-    font-size: 120%;
-    /* color: blue; */
   }
 }
 
 @media (width >= 80em) {
   h1 {
     font-size: xx-large;
-    /* background-color: green; */
   }
 
   #menu-button {
     font-size: xx-large;
   }
-
-  section.text p {
-    font-size: 130%;
-    /* color: green; */
-  }
 }
-
-/* @media (height < 50ex) {
-  #menu li {
-    font-size: medium;
-  }
-} */
 
 @media (height < 50ex) {
   #menu li {
     font-size: medium;
-    background-color: blue;
   }
 }
 
 @media (height > 90ex) {
   #menu li {
     font-size: xx-large;
-    background-color: red;
   }
-}
-
-@media not (dynamic-range: high) {
-  abbr.hdr {
-    color: red;
-    text-decoration: line-through;
-  }
-
-  /* abbr.hdr::after {
-    content: " 🚫";
-  } */
-}
+} */
