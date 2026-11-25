@@ -354,16 +354,7 @@ footer {
 
 @media (orientation: landscape) or (orientation: portrait) {
   nav #menu-button {
-    width: 10vw;
-    height: 10vw;
-  }
-
-  header {
-    font-size: 2vw;
-  }
-
-  header #avatar {
-    width: 10vw;
+    font-size: 5vw;
   }
 
   header h1 {
@@ -377,7 +368,9 @@ footer {
 
 @media (orientation: landscape) {
   nav #menu-button {
-    font-size: 3vw;
+    width: 10vw;
+    height: 10vw;
+    font-size: 5vw;
   }
 
   header {
@@ -391,6 +384,8 @@ footer {
 
 @media (orientation: portrait) {
   nav #menu-button {
+    width: 10vw;
+    height: 10vh;
     font-size: 5vw;
   }
 
