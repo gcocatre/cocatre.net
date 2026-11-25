@@ -5,12 +5,12 @@ const toTop = () => {
 }
 
 const showMenu = () => {
-  let menu = document.getElementById('menu');
+  let menu = document.getElementById('menu-container');
   menu.style.visibility = 'visible';
 }
 
 const hideMenu = () => {
-  let menu = document.getElementById('menu');
+  let menu = document.getElementById('menu-container');
   menu.style.visibility = 'hidden';
 }
 

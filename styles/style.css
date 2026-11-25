@@ -91,7 +91,7 @@ nav {
     color: #fff;
   }
 
-  #menu {
+  #menu-container {
     z-index: 99;
     position: fixed;
     top: 0;
@@ -105,7 +105,7 @@ nav {
     backdrop-filter: blur(5px);
   }
 
-  #menu ul {
+  #menu-container menu {
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
@@ -118,7 +118,7 @@ nav {
     padding: 0;
   }
 
-  #menu li {
+  #menu-container li {
     list-style-type: none;
     display: inline-flex;
     font-size: x-large;
@@ -126,17 +126,17 @@ nav {
     color: #444;
   }
 
-  #menu li.current span {
+  #menu-container li.current span {
     cursor: default !important;
   }
 
-  #menu a:link,
-  #menu a:visited {
+  #menu-container a:link,
+  #menu-container a:visited {
     color: #fff !important;
   }
 
-  #menu a:link:hover,
-  #menu a:visited:hover {
+  #menu-container a:link:hover,
+  #menu-container a:visited:hover {
     color: #39f !important;
   }
 }
@@ -361,7 +361,7 @@ footer {
     font-size: inherit;
   }
 
-  nav #menu li {
+  nav #menu-container li {
     font-size: 4vh;
   }
 }
