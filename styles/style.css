@@ -68,17 +68,18 @@ nav {
   border: none;
   width: 10vw;
   height: 10vw;
+  font-size: x-large;
   background-color: transparent;
 
   #menu-button {
-    display: inline-flex;
+    display: flex;
     align-items: center;
     justify-content: center;
-    width: 100%;
-    height: 100%;
+    width: 10vw;
     margin: 0;
     padding: 0;
     border: none;
+    font-size: inherit;
     font-weight: bold;
     cursor: pointer;
     background-color: transparent;
@@ -146,14 +147,14 @@ header {
   align-items: center;
   justify-content: left;
   margin: 2vw 2vw 5vh 2vw;
-  gap: 5vh 5vw;
+  gap: 2cap;
 
   #avatar {
     display: block;
     margin: 0;
     padding: 0;
     border: none;
-    width: 10vw;
+    width: auto;
     height: auto;
     border-radius: 50%;
     overflow: hidden;
@@ -173,9 +174,6 @@ header {
     color: #999;
     text-align: left;
     font-family: monospace;
-    font-size: medium;
-    font-weight: normal;
-    /* line-height: 3ex; */
     margin: auto 0;
     padding: 0;
   }
@@ -265,7 +263,7 @@ section.text {
   padding: 0 5vw;
   column-width: 30em;
   column-gap: 5em;
-  column-rule: thin solid #444;
+  column-rule: thin solid #222;
 
   p {
     margin: 0 0 2em 0;
@@ -317,7 +315,7 @@ footer {
   font-family: monospace;
   font-style: normal;
   font-weight: normal;
-  font-size: 1rem;
+  font-size: 1em;
   cursor: default;
 
   address {
@@ -327,6 +325,7 @@ footer {
     justify-content: center;
     gap: 2ex 2em;
     margin: 0;
+    font-size: inherit;
     font-style: normal;
   }
 
@@ -353,81 +352,53 @@ footer {
   }
 }
 
-/* @media screen and (max-aspect-ratio: 1) {
-  html, body {
-    background-color: blue;
+@media (orientation: landscape) or (orientation: portrait) {
+  nav #menu-button {
+    width: 10vw;
+    height: 10vw;
+  }
+
+  header {
+    font-size: 2vw;
+  }
+
+  header #avatar {
+    width: 10vw;
+  }
+
+  header h1 {
+    font-size: inherit;
+  }
+
+  nav #menu li {
+    font-size: 4vh;
   }
 }
 
-@media screen and (min-aspect-ratio: 1) {
-  html, body {
-    background-color: orange;
-  }
-} */
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/*
-@media (width < 30em) {
-  h1 {
-    font-size: medium;
+@media (orientation: landscape) {
+  nav #menu-button {
+    font-size: 3vw;
   }
 
-  #menu-button {
-    font-size: large;
+  header {
+    font-size: 2vw;
+  }
+
+  header #avatar {
+    width: 10vw;
   }
 }
 
-@media (30em <= width < 50em) {
-  h1 {
-    font-size: large;
+@media (orientation: portrait) {
+  nav #menu-button {
+    font-size: 5vw;
   }
 
-  #menu-button {
-    font-size: x-large;
+  header {
+    font-size: 2vh;
+  }
+
+  header #avatar {
+    width: 10vh;
   }
 }
-
-@media (50em <= width < 80em) {
-  h1 {
-    font-size: x-large;
-  }
-
-  #menu-button {
-    font-size: xx-large;
-  }
-}
-
-@media (width >= 80em) {
-  h1 {
-    font-size: xx-large;
-  }
-
-  #menu-button {
-    font-size: xx-large;
-  }
-}
-
-@media (height < 50ex) {
-  #menu li {
-    font-size: medium;
-  }
-}
-
-@media (height > 90ex) {
-  #menu li {
-    font-size: xx-large;
-  }
-} */
