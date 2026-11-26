@@ -347,6 +347,11 @@ footer {
 
 @media not (dynamic-range: high) {
   abbr.hdr {
+    color: #444;
+    text-decoration: none;
+  }
+
+  abbr.hdr-red {
     color: red;
     text-decoration: line-through;
   }
