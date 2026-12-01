@@ -6,11 +6,22 @@ const toTop = () => {
 
 const showMenu = () => {
   let menu = document.getElementById('menu-container');
-  menu.style.visibility = 'visible';
+  menu.style.display = 'block';
 }
 
 const hideMenu = () => {
   let menu = document.getElementById('menu-container');
-  menu.style.visibility = 'hidden';
+  menu.style.display = 'none';
 }
 
+const showLargeAvatar = () => {
+  let element = document.getElementById('large-avatar-container');
+  element.style.display = 'flex';
+  console.log('showLargeAvatar()');
+}
+
+const hideLargeAvatar = () => {
+  let element = document.getElementById('large-avatar-container');
+  element.style.display = 'none';
+  console.log('hideLargeAvatar()');
+}

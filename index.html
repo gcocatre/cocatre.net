@@ -29,7 +29,7 @@
     </div>
   </nav>
   <header>
-    <div id="avatar"><a href="/a-propos/"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar"></a></div>
+    <div id="avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar" onclick="showLargeAvatar()"></div>
     <h1><a href="/a-propos/"><span id="author">Guillaume Cocatre‑Zilgien</span><br><span class="nobreak">Photographie <abbr class="hdr" title="High Dynamic Range" lang="en">HDR</abbr></span></a></h1>
   </header>
   <main>
@@ -58,6 +58,10 @@
       <div class="nobreak">E‑mail : <a href="mailto:contact@cocatre.net">contact@cocatre.net</a></div>
     </address>
   </footer>
+
+  <div id="large-avatar-container" onclick="hideLargeAvatar()">
+    <div id="large-avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar"></div>
+  </div>
 </body>
 
 </html>
