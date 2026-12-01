@@ -17,8 +17,8 @@
 
 <body id="top">
   <nav>
-    <button id="menu-button" onclick="show('menu-container')">≡</button>
-    <div id="menu-container" onclick="hide('menu-container')">
+    <button id="menu-button" onclick="showMenu()">≡</button>
+    <div id="menu-container" onclick="hideMenu()">
       <menu>
         <li class="current"><span class="nobreak">Accueil</span></li>
         <li><a href="/a-propos/"><span class="nobreak">À Propos</span></a></li>
@@ -29,10 +29,7 @@
     </div>
   </nav>
   <header>
-    <div id="large-avatar-container" onclick="hide('large-avatar-container')">
-      <div id="large-avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="Author's picture"></div>
-    </div>
-    <div id="avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar" onclick="show('large-avatar-container')"></div>
+    <div id="avatar"><a href="/a-propos/"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar"></a></div>
     <h1><a href="/a-propos/"><span id="author">Guillaume Cocatre‑Zilgien</span><br><span class="nobreak">Photographie <abbr class="hdr" title="High Dynamic Range" lang="en">HDR</abbr></span></a></h1>
   </header>
   <main>
