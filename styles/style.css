@@ -17,12 +17,18 @@ html, body, main {
   padding: 0;
 }
 
+abbr {
+  text-decoration: none;
+  cursor: help;
+}
+
 a:link,
 a:visited {
   border: none;
   background-color: transparent;
   color: #999;
   text-decoration: none;
+  cursor: pointer;
 }
 
 a:link:hover,
@@ -31,11 +37,16 @@ a:visited:hover {
   background-color: transparent;
   color: #39f;
   text-decoration: none;
+  cursor: pointer;
 }
 
-abbr {
+a:link abbr,
+a:visited abbr,
+a:link:hover abbr,
+a:visited:hover abbr {
+  border: none;
   text-decoration: none;
-  cursor: help;
+  cursor: pointer;
 }
 
 em {
@@ -312,12 +323,12 @@ section.text {
 
   a:link,
   a:visited {
-    color: #39f !important;
+    color: #39f;
   }
 
   a:link:hover,
   a:visited:hover {
-    color: #39f !important;
+    color: #39f;
   }
 
   a:link abbr,
@@ -331,6 +342,13 @@ section.text {
     background-color: inherit;
     color: inherit;
     text-decoration: inherit;
+    cursor: pointer;
+  }
+
+  a[target="_blank"]:link,
+  a[target="_blank"]:visited {
+    background-color: inherit;
+    color: #f93;
   }
 }
 
@@ -373,6 +391,12 @@ footer {
   #page-top-button:hover {
     background-color: #39f;
     color: #fff;
+  }
+
+  a[target="_blank"]:link:hover,
+  a[target="_blank"]:visited:hover {
+    background-color: inherit;
+    color: #f93 !important;
   }
 }
 
