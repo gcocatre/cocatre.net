@@ -28,10 +28,12 @@
       </menu>
     </div>
   </nav>
+
   <header>
-    <div id="avatar"><a href="/"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar"></a></div>
+    <div id="avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar" onclick="showLargeAvatar()"></div>
     <h1><a href="/"><span id="author">Guillaume Cocatre‑Zilgien</span><br><span class="nobreak">Photographe</span></a></h1>
   </header>
+
   <main>
     <section id="about" class="text">
       <p>Ancien développeur, j'ai toujours eu une affinité pour la photographie. Depuis quelques années, cette affinité
@@ -59,6 +61,7 @@
       <p class="back"><a href="/">&leftarrow;&nbsp;Accueil</a></p>
     </section>
   </main>
+
   <footer>
     <div class="nobreak"><span>&copy;&nbsp;2026&nbsp;Guillaume&nbsp;Cocatre‑Zilgien</span>&nbsp;&nbsp;<button id="page-top-button" onclick="toTop()">⋀</button></div>
     <address>
@@ -66,6 +69,10 @@
       <div class="nobreak">E‑mail : <a href="mailto:contact@cocatre.net">contact@cocatre.net</a></div>
     </address>
   </footer>
+
+  <div id="large-avatar-container" onclick="hideLargeAvatar()">
+    <div id="large-avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar"></div>
+  </div>
 </body>
 
 </html>

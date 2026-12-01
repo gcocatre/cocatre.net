@@ -21,7 +21,7 @@
     <div id="menu-container" onclick="hideMenu()">
       <menu>
         <li><a href="/"><span class="nobreak">Accueil</span></a></li>
-        <li><a href="/a-propos/" type="author"><span class="nobreak">À Propos</span></a></li>
+        <li><a href="/about/" type="author"><span class="nobreak">À Propos</span></a></li>
         <li class="current"><span class="nobreak">Concerts</span></li>
         <li><a href="/portraits/"><span class="nobreak">Portraits</span></a></li>
         <li><a href="mailto:contact@cocatre.net" type="author"><span class="nobreak">Contact</span></a></li>
@@ -29,7 +29,7 @@
     </div>
   </nav>
   <header>
-    <div id="avatar"><a href="/"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar"></a></div>
+    <div id="avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar" onclick="showLargeAvatar()"></div>
     <h1><a href="/"><span id="author">Guillaume Cocatre‑Zilgien</span><br><span class="nobreak">Concerts <abbr class="hdr" title="High Dynamic Range" lang="en">HDR</abbr></span></a></h1>
   </header>
   <main>
@@ -49,12 +49,16 @@
     </section>
   </main>
   <footer>
-    <div class="nobreak"><span>&copy;&nbsp;2026&nbsp;<a href="/a-propos/" type="author">Guillaume&nbsp;Cocatre‑Zilgien</a></span>&nbsp;&nbsp;<button id="page-top-button" onclick="toTop()">⋀</button></div>
+    <div class="nobreak"><span>&copy;&nbsp;2026&nbsp;<a href="/about/" type="author">Guillaume&nbsp;Cocatre‑Zilgien</a></span>&nbsp;&nbsp;<button id="page-top-button" onclick="toTop()">⋀</button></div>
     <address>
       <div class="nobreak">Instagram : <a href="https://www.instagram.com/g.cocatre/" target="_blank" rel="noopener">@g.cocatre</a></div>
       <div class="nobreak">E‑mail : <a href="mailto:contact@cocatre.net" type="author">contact@cocatre.net</a></div>
     </address>
   </footer>
+
+  <div id="large-avatar-container" onclick="hideLargeAvatar()">
+    <div id="large-avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar"></div>
+  </div>
 </body>
 
 </html>
