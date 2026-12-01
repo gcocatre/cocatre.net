@@ -189,15 +189,18 @@ header {
     }
 
     a:link,
-    a:visited,
-    a:link #author,
-    a:visited #author {
+    a:visited {
       color: #999;
     }
 
     a:link:hover,
     a:visited:hover {
       color: #39f;
+    }
+
+    a:link #author,
+    a:visited #author {
+      color: #ccc;
     }
 
     a:link:hover #author,
