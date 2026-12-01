@@ -183,24 +183,51 @@ header {
     color: #fff;
   }
 
-  a:link,
-  a:visited {
-    color: #999 !important;
+  h1 {
+    a {
+      display: block;
+    }
+
+    a:link,
+    a:visited,
+    a:link #author,
+    a:visited #author {
+      color: #999;
+    }
+
+    a:link:hover,
+    a:visited:hover {
+      color: #39f;
+    }
+
+    a:link:hover #author,
+    a:visited:hover #author {
+      color: #fff;
+    }
   }
 
-  a:link:hover,
-  a:visited:hover {
-    color: #fff !important;
+  h1.home {
+    a.link:hover,
+    a:visited:hover {
+      color: #fff !important;
+    }
+
+    a.author:link:hover,
+    a.author:visited:hover,
+    a.author:link:hover #author,
+    a.author:visited:hover #author {
+      color: #39f;
+    }
   }
 
-  a:link #author,
-  a:visited #author {
-    color: #999 !important;
+  h1:hover .current-location,
+  h1:hover .current-location {
+    display: none;
   }
 
-  a:link:hover #author,
-  a:visited:hover #author {
-    color: #39f !important;
+  h1:hover .back-to-home::after,
+  h1:hover .back-to-home::after {
+    content: "← Accueil";
   }
 }
 
