@@ -310,7 +310,7 @@ section.text {
   p {
     margin: 0 0 2em 0;
     line-height: 2em;
-    font-size: 1rem;
+    font-size: 110%;
     font-family: monospace;
     text-align: justify;
     text-indent: 5em;
