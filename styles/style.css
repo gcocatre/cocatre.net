@@ -242,6 +242,7 @@ header {
   h1:hover .back-to-home::after,
   h1:hover .back-to-home::after {
     content: "← Accueil";
+    /* content: "‹ Accueil"; */
   }
 }
 
