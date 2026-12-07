@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" />
+  <meta charset="utf-8" />
+  <meta name="author" content="Guillaume Cocatre-Zilgien" />
+  <meta name="description" content="Guillaume Cocatre-Zilgien, photographe spécialisé en photographie HDR" />
+  <title>About Guillaume Cocatre-Zilgien</title>
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/styles/style.css" />
+  <script src="/scripts/script.js"></script>
+</head>
+
+<body>
+  <nav>
+    <button id="menu-button" onclick="showMenu()">≡</button>
+    <div id="menu-container" onclick="hideMenu()">
+      <menu>
+        <li><a href="/en/"><span class="nobreak">Home</span></a></li>
+        <li class="current"><span class="nobreak">About</span></li>
+        <li><a href="/en/concerts/"><span class="nobreak">Concerts</span></a></li>
+        <li><a href="/en/portraits/"><span class="nobreak">Portraits</span></a></li>
+        <li><a href="/en/street/"><span class="nobreak"><em>Street</em></span></a></li>
+      </menu>
+    </div>
+  </nav>
+
+  <header>
+    <div id="avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar" onclick="showLargeAvatar()"></div>
+    <h1><a class="author" href="/en/"><span id="author">Guillaume Cocatre‑Zilgien</span><br><span class="current-location nobreak">Photographer</span><span class="back-to-home-en"></span></a></h1>
+  </header>
+
+  <main>
+    <section id="about" class="text">
+      <p>As a former developer, my affinity for photography has become a true passion.</p>
+      <p>I've come to experiment in different domains (<em>street</em>, portraits, concerts, travel, architecture, bars,
+        parties…) and various techniques (color, black and white, flash…). Lately, I've been drawn to a logical evolution:
+        <a href="https://en.wikipedia.org/wiki/High_dynamic_range" target="_blank" rel="noopener" lang="en"><em
+        lang="en">High Dynamic Range</em></a>, which brings an extended range of colors, and especially luminosity, which
+        traditional photography was never able to properly render. Thanks to <a href="https://en.wikipedia.org/wiki/OLED"
+        target="_blank" rel="noopener" lang="en"><abbr title="organic light-emitting diode" lang="en">OLED</abbr></a>
+        displays (and, to a lesser extent, <a href="https://en.wikipedia.org/wiki/LED-backlit_LCD#Mini_LED" target="_blank"
+        rel="noopener" lang="en">Mini&nbsp;<abbr title="light-emitting diode" target="_blank" rel="noopener" lang="en">LED</abbr></a>
+        or <a href="https://en.wikipedia.org/wiki/MicroLED" target="_blank" rel="noopener" lang="en">Micro<abbr
+        title="light-emitting diode" lang="en">LED</abbr></a>), blacks get dark and light gets bright.
+      </p>
+      <p>In order to fully appreciate such photographs, a compatible setup is required: external or laptop displays,
+        tablets, television sets… and smartphones, the first devices with such capabilities and also the most widespread.
+        If your setup is unable to display my photos properly, the <strong><abbr class="hdr-red" title="High Dynamic Range"
+        lang="en">HDR</abbr></strong> abbreviation will be shown here stricken, in red.
+      </p>
+      <p>I built this website not only to host my portfolio, but also to feature my work with the least amount of compromise.
+        Commercial services, free or not, excessively degrade quality, showing small images, and sometimes without the
+        possibility of flipping the display in landscape mode whenever a piece demands it.
+      </p>
+      <p>Instagram in particular, strongly favors the <span class="nobreak">4:5</span> (or <span class="nobreak">5:4</span>)
+        <a href="https://en.wikipedia.org/wiki/Aspect_ratio_(image)" target="_blank" rel="noopener" lang="en">aspect ratio</a>
+        even though the originals are nearly always captured in <span class="nobreak">3:2</span> or <span class="nobreak">4:3</span>
+        (and <em>vice versa</em> in portrait orientation), sometimes <span class="nobreak">65:24</span>. Such platforms leave no
+        room for such wide formats, literally and figuratively.
+      </p>
+      <p>While film photography is surfing on a wave of nostalgia, my approach is deliberately opposite: giving luminous
+         contrasts the spotlight.
+      </p>
+      <p class="back"><a href="/en/">&leftarrow;&nbsp;Home</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="nobreak"><span>&copy;&nbsp;2026&nbsp;Guillaume&nbsp;Cocatre‑Zilgien</span>&nbsp;&nbsp;<button id="page-top-button" onclick="toTop()">⋀</button></div>
+    <address>
+      <div class="nobreak">Instagram : <a href="https://www.instagram.com/g.cocatre/" target="_blank" rel="noopener">@g.cocatre</a></div>
+      <div class="nobreak">E‑mail : <a href="mailto:contact@cocatre.net">contact@cocatre.net</a></div>
+    </address>
+    <div class="nobreak"><a href="/fr/about/" lang="fr">🇫🇷 Français</a></div>
+  </footer>
+
+  <div id="large-avatar-container" onclick="hideLargeAvatar()">
+    <div id="large-avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar"></div>
+  </div>
+</body>
+
+</html>

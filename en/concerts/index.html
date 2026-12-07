@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" />
+  <meta charset="utf-8" />
+  <meta name="author" content="Guillaume Cocatre-Zilgien" />
+  <meta name="description" content="Photos HDR de concerts par Guillaume Cocatre-Zilgien" />
+  <title>Concerts | Guillaume Cocatre-Zilgien</title>
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/styles/style.css" />
+  <script src="/scripts/script.js"></script>
+</head>
+
+<body id="top">
+  <nav>
+    <button id="menu-button" onclick="showMenu()">≡</button>
+    <div id="menu-container" onclick="hideMenu()">
+      <menu>
+        <li><a href="/en/"><span class="nobreak">Home</span></a></li>
+        <li><a href="/en/about/" type="author"><span class="nobreak">About</span></a></li>
+        <li class="current"><span class="nobreak">Concerts</span></li>
+        <li><a href="/en/portraits/"><span class="nobreak">Portraits</span></a></li>
+        <li><a href="/en/street/"><span class="nobreak"><em>Street</em></span></a></li>
+      </menu>
+    </div>
+  </nav>
+  <header>
+    <div id="avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar" onclick="showLargeAvatar()"></div>
+    <h1><a class="author" href="/en/"><span id="author">Guillaume Cocatre‑Zilgien</span><br><span class="current-location nobreak"><abbr class="hdr" title="High Dynamic Range" lang="en">HDR</abbr> Concerts</span><span class="back-to-home-en"></span></a></h1>
+  </header>
+  <main>
+    <section id="photo-list">
+      <div class="portrait-list">
+        <div class="small-photo portrait"><img class="black-and-white" type="image/avif" src="/photos/concerts/BiZE/20260312-114704-00175.avif" width="1080" height="1620"></div>
+        <div class="small-photo portrait"><img class="black-and-white" type="image/avif" src="/photos/concerts/BiZE/20260312-131951-00190.avif" width="1080" height="1620"></div>
+      </div>
+      <div class="landscape-list">
+        <div class="small-photo landscape"><img loading="lazy" class="black-and-white" type="image/avif" src="/photos/concerts/BiZE/20260312-125641-00186.avif" width="1620" height="1080"></div>
+        <div class="small-photo landscape"><img loading="lazy" type="image/avif" src="/photos/concerts/20260414-182400-00258.avif" width="1620" height="1080"></div>
+      </div>
+      <div class="portrait-list">
+        <div class="small-photo portrait"><img loading="lazy" type="image/avif" src="/photos/concerts/Knobil/20260324-190639-00210.avif" width="1080" height="1620"></div>
+        <div class="small-photo portrait"><img loading="lazy" type="image/avif" src="/photos/concerts/Knobil/20260324-191441-00220.avif" width="1080" height="1620"></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="nobreak"><span>&copy;&nbsp;2026&nbsp;<a href="/en/about/" type="author">Guillaume&nbsp;Cocatre‑Zilgien</a></span>&nbsp;&nbsp;<button id="page-top-button" onclick="toTop()">⋀</button></div>
+    <address>
+      <div class="nobreak">Instagram : <a href="https://www.instagram.com/g.cocatre/" target="_blank" rel="noopener">@g.cocatre</a></div>
+      <div class="nobreak">E‑mail : <a href="mailto:contact@cocatre.net" type="author">contact@cocatre.net</a></div>
+    </address>
+    <div class="nobreak"><a href="/fr/concerts/" lang="fr">🇫🇷 Français</a></div>
+  </footer>
+
+  <div id="large-avatar-container" onclick="hideLargeAvatar()">
+    <div id="large-avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar"></div>
+  </div>
+</body>
+
+</html>

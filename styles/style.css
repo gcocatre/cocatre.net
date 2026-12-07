@@ -239,9 +239,15 @@ header {
     display: none;
   }
 
-  h1:hover .back-to-home::after,
-  h1:hover .back-to-home::after {
+  h1:hover .back-to-home-fr::after,
+  h1:hover .back-to-home-fr::after {
     content: "← Accueil";
+    /* content: "‹ Accueil"; */
+  }
+
+  h1:hover .back-to-home-en::after,
+  h1:hover .back-to-home-en::after {
+    content: "← Home";
     /* content: "‹ Accueil"; */
   }
 }
