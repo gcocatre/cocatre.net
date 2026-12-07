@@ -310,8 +310,8 @@ section.text {
   max-width: 90dvw;
   margin: 5vh 5vw;
   padding: 0 5vw;
-  column-width: 30em;
-  column-gap: 5em;
+  column-width: 26em;
+  column-gap: 3em;
   column-rule: thin solid #222;
 
   p {
@@ -319,7 +319,7 @@ section.text {
     line-height: 2em;
     font-size: medium;
     text-align: justify;
-    text-indent: 5em;
+    text-indent: 3em;
   }
 
   p.back {
