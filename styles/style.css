@@ -383,18 +383,21 @@ footer {
     font-style: normal;
   }
 
-  #page-top-button {
+  #page-top-button,
+  #bottom-menu-button {
     border: none;
-    border-radius: 25%;
-    font-weight: bold;
+    /* border-radius: 25%; */
+    font-weight: normal;
     font-size: small;
     cursor: pointer;
-    background-color: #222;
+    /* background-color: #222; */
+    background-color: inherit;
     color: #999;
   }
 
-  #page-top-button:hover {
-    background-color: #39f;
+  #page-top-button:hover,
+  #bottom-menu-button:hover {
+    background-color: transparent;
     color: #fff;
   }
 
