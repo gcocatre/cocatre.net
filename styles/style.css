@@ -386,12 +386,10 @@ footer {
   #page-top-button,
   #bottom-menu-button {
     border: none;
-    /* border-radius: 25%; */
     font-weight: normal;
     font-size: small;
     cursor: pointer;
-    /* background-color: #222; */
-    background-color: inherit;
+    background-color: transparent;
     color: #999;
   }
 
