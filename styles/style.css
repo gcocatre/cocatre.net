@@ -372,7 +372,7 @@ footer {
   font-size: small;
   cursor: default;
 
-  address {
+  address, #bottom {
     display: flex;
     flex-flow: row wrap;
     align-items: center;
