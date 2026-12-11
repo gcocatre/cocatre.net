@@ -442,11 +442,13 @@ footer {
   #hdr-compatibility-sentence-fr::after {
     content: "Votre appareil et navigateur web sont compatibles HDR.";
     color: #fff;
+    font-weight: bold;
   }
 
   #hdr-compatibility-sentence-en::after {
     content: "Your device and your web browser have HDR capability.";
     color: #fff;
+    font-weight: bold;
   }
 }
 
