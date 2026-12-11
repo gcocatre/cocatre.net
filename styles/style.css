@@ -426,6 +426,28 @@ footer {
     color: red;
     text-decoration: line-through;
   }
+
+  #hdr-compatibility-sentence-fr::after {
+    content: "Votre appareil et / ou navigateur web semblent ne pas être compatibles HDR.";
+    color: red;
+  }
+
+  #hdr-compatibility-sentence-en::after {
+    content: "Your device and / or your web browser seem to lack HDR capability.";
+    color: red;
+  }
+}
+
+@media (dynamic-range: high) {
+  #hdr-compatibility-sentence-fr::after {
+    content: "Votre appareil et navigateur web sont compatibles HDR.";
+    color: #fff;
+  }
+
+  #hdr-compatibility-sentence-en::after {
+    content: "Your device and your web browser have HDR capability.";
+    color: #fff;
+  }
 }
 
 @media (orientation: landscape) or (orientation: portrait) {
