@@ -2,5 +2,4 @@ ErrorDocument 404 /404.html
 Options -Indexes
 
 RewriteEngine  on
-RewriteRule ^photography$ /fr/
-RewriteRule ^$ /fr/
+RewriteRule ^/photography$ /fr/
