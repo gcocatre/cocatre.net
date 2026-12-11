@@ -2,4 +2,5 @@ ErrorDocument 404 /404.html
 Options -Indexes
 
 RewriteEngine  on
-RewriteRule ^foobar$ /en/street
+RewriteRule ^photography$ /fr/
+RewriteRule ^/$ /fr/
