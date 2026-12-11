@@ -3,3 +3,4 @@ Options -Indexes
 
 RewriteEngine  on
 RewriteRule ^photography$ /fr/
+RewriteRule ^$ /fr/ [L]
