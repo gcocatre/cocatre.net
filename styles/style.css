@@ -445,7 +445,7 @@ footer {
   }
 
   #hdr-compatibility-sentence-en::after {
-    content: "Your display and your web browser have HDR capability.";
+    content: "Your display and web browser have HDR capability.";
     color: #3f9;
   }
 }
