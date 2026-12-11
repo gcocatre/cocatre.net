@@ -18,7 +18,6 @@
 
 <body>
   <nav>
-    <button id="menu-button" onclick="showMenu()">≡</button>
     <div id="menu-container" onclick="hideMenu()">
       <menu>
         <li><a href="/fr/"><span class="nobreak">Accueil</span></a></li>
@@ -32,13 +31,13 @@
 
   <header>
     <div id="avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar" onclick="showLargeAvatar()"></div>
-    <h1><a class="author" href="/"><span id="author">Guillaume Cocatre‑Zilgien</span><br><span class="current-location nobreak">Photographe</span><span class="back-to-home"></span></a></h1>
+    <h1 onclick="showMenu()"><span id="author">Guillaume Cocatre‑Zilgien</span><br><span class="current-location nobreak">404</span><span class="display-menu"></span></h1>
   </header>
 
   <main>
     <section id="about" class="text">
-      <p><span lang="fr">Erreur 404: page inexistante</span> | <span lang="en">Error 404: Not Found</span></p>
-      <p class="back"><a href="/fr/">&leftarrow;&nbsp;Accueil</a></p>
+      <p><span lang="fr">Erreur 404: page inexistante</span> | <a href="/fr/">&rightarrow;&nbsp;Accueil</a></p>
+      <p><span lang="en">Error 404: Not Found</span> | <a href="/en/">&rightarrow;&nbsp;Home</a></p>
     </section>
   </main>
 

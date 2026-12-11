@@ -20,7 +20,6 @@
 
 <body id="top">
   <nav>
-    <button id="menu-button" onclick="showMenu()">≡</button>
     <div id="menu-container" onclick="hideMenu()">
       <menu>
         <li><a href="/fr/"><span class="nobreak">Accueil</span></a></li>
@@ -34,7 +33,7 @@
 
   <header>
     <div id="avatar"><img class="black-and-white" src="/images/GCZ.jpg" width="720" height="720" alt="avatar" onclick="showLargeAvatar()"></div>
-    <h1><a class="author" href="/fr/"><span id="author">Guillaume Cocatre‑Zilgien</span><br><span class="current-location nobreak">Portraits <abbr class="hdr" title="High Dynamic Range" lang="en">HDR</abbr></span><span class="back-to-home-fr"></span></a></h1>
+    <h1 onclick="showMenu()"><span id="author">Guillaume Cocatre‑Zilgien</span><br><span class="current-location nobreak">Portraits <abbr class="hdr" title="High Dynamic Range" lang="en">HDR</abbr></span><span class="display-menu"></span></h1>
   </header>
 
   <main>
