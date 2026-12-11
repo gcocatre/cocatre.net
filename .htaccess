@@ -1,2 +1,5 @@
 ErrorDocument 404 /404.html
 Options -Indexes
+
+RewriteEngine  on
+RewriteRule "^/test$" "/en/" [R=301,L]
