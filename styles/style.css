@@ -128,11 +128,19 @@ nav {
     display: inline-flex;
     font-size: x-large;
     background-color: transparent;
-    color: #444;
+    color: #999;
   }
 
   #menu-container li.current span {
     cursor: default !important;
+  }
+
+  #menu-container li.current span::before {
+    content: "[ "
+  }
+
+  #menu-container li.current span::after {
+    content: " ]"
   }
 
   #menu-container a:link,
