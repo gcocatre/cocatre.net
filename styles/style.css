@@ -493,6 +493,14 @@ body#landing-page {
     background-color: transparent;
     text-decoration: none;
   }
+
+  footer a[target="_blank"]:link,
+  footer a[target="_blank"]:visited,
+  footer a[target="_blank"]:link:hover,
+  footer a[target="_blank"]:visited:hover {
+    background-color: inherit;
+    color: #f93 !important;
+  }
 }
 
 
