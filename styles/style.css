@@ -49,6 +49,20 @@ a:visited:hover abbr {
   cursor: pointer;
 }
 
+a.link-to-french:link::before,
+a.link-to-french:visited::before,
+a.link-to-french:link:hover::before,
+a.link-to-french:visited:hover::before {
+  content: "🇫🇷 ";
+}
+
+a.link-to-english:link::before,
+a.link-to-english:visited::before,
+a.link-to-english:link:hover::before,
+a.link-to-english:visited:hover::before {
+  content: "🇬🇧 ";
+}
+
 em {
   font-style: italic;
 }
