@@ -376,22 +376,36 @@ footer {
     font-style: normal;
   }
 
+  #page-top-button::before {
+    content: "↑ "
+  }
+
   #page-top-button,
-  #bottom-menu-button {
+  #bottom-menu-button,
+  #page-top-button:hover,
+  #bottom-menu-button:hover {
     border: none;
     font-weight: normal;
     font-size: small;
     cursor: pointer;
     background-color: transparent;
-    color: #999;
-  }
-
-  #page-top-button:hover,
-  #bottom-menu-button:hover {
-    background-color: transparent;
     color: #fff;
   }
 
+  #bottom-menu-button::before {
+    content: "≡ "
+  }
+
+  a:link,
+  a:visited,
+  a:link:hover,
+  a:visited:hover {
+    background-color: inherit;
+    color: #39f !important;
+  }
+
+  a[target="_blank"]:link,
+  a[target="_blank"]:visited,
   a[target="_blank"]:link:hover,
   a[target="_blank"]:visited:hover {
     background-color: inherit;
@@ -474,6 +488,10 @@ body#landing-page {
       max-height: 60svh;
       margin: 0 auto;
       border: thick solid #39f;
+    }
+
+    div img.external {
+      border: thick solid #f93;
     }
 
     #landing-page-avatar {
