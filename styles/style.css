@@ -350,7 +350,7 @@ footer {
   flex-flow: column wrap;
   align-items: center;
   justify-content: center;
-  gap: 2ex 2em;
+  gap: 3ex 2em;
   margin: 5vh 2vw;
   background-color: transparent;
   color: #666;
@@ -364,7 +364,7 @@ footer {
     flex-flow: row wrap;
     align-items: center;
     justify-content: center;
-    gap: 2ex 2em;
+    gap: 3ex 2em;
     margin: 0;
     font-size: small;
     font-style: normal;
