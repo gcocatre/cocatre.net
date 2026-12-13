@@ -419,6 +419,7 @@ footer {
 
   #large-avatar img {
     width: 90%;
+    margin: auto 5%;
     height: auto;
     max-height: 90vh;
     border: none;
