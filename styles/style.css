@@ -192,20 +192,6 @@ header {
     }
   }
 
-  /* h1.home {
-    a.link:hover,
-    a:visited:hover {
-      color: #fff !important;
-    }
-
-    a.author:link:hover,
-    a.author:visited:hover,
-    a.author:link:hover #author,
-    a.author:visited:hover #author {
-      color: #39f;
-    }
-  } */
-
   h1:hover {
     cursor: pointer;
   }
@@ -229,13 +215,11 @@ header {
   h1:hover .display-menu::after,
   h1:hover .display-menu::after {
     content: "→ Menu";
-    /* content: "‹ Accueil"; */
   }
 
   h1:hover .display-menu::after,
   h1:hover .display-menu::after {
     content: "→ Menu";
-    /* content: "‹ Accueil"; */
   }
 }
 
@@ -244,10 +228,8 @@ section#photo-list {
   flex-direction: column;
   flex-wrap: wrap;
   align-items: center;
-  /* gap: 5svh 5svw; */
-  gap: 0;
+  gap: 5svw;
   max-width: 100svw;
-  /* margin: 5dvh 5dvw; */
   margin: 0;
   padding: 0;
 
@@ -258,37 +240,29 @@ section#photo-list {
       flex-wrap: wrap;
       align-items: center;
       justify-content: center;
-      gap: 5svw 5svw;
-      margin: 5svw 0 0 0;
+      gap: 5svw;
+      margin: 0;
       padding: 0;
       width: 100%;
-      max-width: 100%;
+      border: none;
   }
 
-  div.small-photo {
+  img.small-photo {
     display: block;
     margin: 0;
-    padding: 0;
     border: none;
-    max-width: 100svw;
-    max-height: 100svh;
-  }
-
-  div.small-photo.portrait img {
-    width: 100%;
-    height: auto;
-  }
-
-  div.small-photo.landscape img {
     width: auto;
-    height: 100%;
-  }
-
-  div.small-photo img {
-    display: block;
-    margin: auto;
+    height: auto;
     max-width: 100svw;
     max-height: 100svh;
+  }
+
+  img.small-photo.portrait {
+    aspect-ratio: 2/3;
+  }
+
+  img.small-photo.landscape {
+    aspect-ratio: 3/2;
   }
 }
 
@@ -587,5 +561,41 @@ body#landing-page {
       max-width: 60svw;
       max-height: 30svh;
     }
+  }
+}
+
+@media (aspect-ratio <= 2/3) {
+  img.small-photo.portrait {
+    width: 100svw !important;
+    height: auto !important;
+  }
+
+  img.small-photo.landscape {
+    width: 100svw !important;
+    height: auto !important;
+  }
+}
+
+@media (aspect-ratio > 2/3) and (aspect-ratio < 3/2) {
+  img.small-photo.portrait {
+    height: 100svh !important;
+    width: auto !important;
+  }
+
+  img.small-photo.landscape {
+    width: 100svw !important;
+    height: auto !important;
+  }
+}
+
+@media (aspect-ratio >= 3/2) {
+  img.small-photo.portrait {
+    height: 100svh !important;
+    width: auto !important;
+  }
+
+  img.small-photo.landscape {
+    height: 100svh !important;
+    width: auto !important;
   }
 }
