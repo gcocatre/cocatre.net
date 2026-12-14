@@ -66,19 +66,9 @@ img.mirror {
 }
 
 nav {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  position: absolute;
-  top: 2vw;
-  right: 2vw;
   margin: 0;
   padding: 0;
   border: none;
-  width: 10vw;
-  height: 10vw;
   font-size: x-large;
   background-color: transparent;
 
@@ -244,10 +234,8 @@ section#photo-list {
   flex-direction: column;
   flex-wrap: wrap;
   align-items: center;
-  /* gap: 5svh 5svw; */
   gap: 0;
   max-width: 100svw;
-  /* margin: 5dvh 5dvw; */
   margin: 0;
   padding: 0;
 
@@ -262,7 +250,7 @@ section#photo-list {
       margin: 5svw 0 0 0;
       padding: 0;
       width: 100%;
-      max-width: 100%;
+      max-width: 100svw;
   }
 
   div.small-photo {
@@ -274,21 +262,13 @@ section#photo-list {
     max-height: 100svh;
   }
 
-  div.small-photo.portrait img {
-    width: 100%;
-    height: auto;
-  }
-
-  div.small-photo.landscape img {
-    width: auto;
-    height: 100%;
-  }
-
   div.small-photo img {
     display: block;
-    margin: auto;
+    width: auto;
+    height: auto;
     max-width: 100svw;
     max-height: 100svh;
+    margin: auto;
   }
 }
 
@@ -554,6 +534,10 @@ body#landing-page {
 }
 
 @media (orientation: landscape) {
+  html, body {
+    background-color: pink;
+  }
+
   header {
     font-size: 2vw;
   }
@@ -564,6 +548,10 @@ body#landing-page {
 }
 
 @media (orientation: portrait) {
+  html, body {
+    background-color: yellow;
+  }
+
   header {
     font-size: 2vh;
   }
