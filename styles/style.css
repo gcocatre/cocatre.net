@@ -225,27 +225,14 @@ header {
 
 section#photo-list {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 5svw;
   max-width: 100svw;
   margin: 0;
   padding: 0;
-
-  div.portrait-list,
-  div.landscape-list {
-      display: flex;
-      flex-direction: row;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 5svw;
-      margin: 0;
-      padding: 0;
-      width: 100%;
-      border: none;
-  }
 
   img.small-photo {
     display: block;
