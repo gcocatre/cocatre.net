@@ -2,4 +2,5 @@ ErrorDocument 404 /404.html
 Options -Indexes
 
 RewriteEngine  on
+RewriteRule ^p/photographe.html$ /fr/about/ [L]
 RewriteRule ^$ /fr/ [L]
