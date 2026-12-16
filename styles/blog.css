@@ -1,6 +1,12 @@
+main#blog-list {
+  margin: 0 auto;
+  padding: 0;
+  width: 90svw;
+}
+
 main.blog {
   margin: 0 auto;
-  padding: 0; */
+  padding: 0;
 
   h2, h3 {
     background-color: transparent;
@@ -26,7 +32,7 @@ main.blog {
 
 section.blog-items {
   margin: 5rcap auto;
-  max-width: 60vw;
+  max-width: 90svw;
   background-color: transparent;
   color: #ccc;
 
@@ -42,7 +48,7 @@ section.blog-items {
 
   li .small-photo {
     width: auto;
-    max-width: 60vw;
+    max-width: 100%;
     height: auto !important;
   }
 
@@ -53,11 +59,6 @@ section.blog-items {
   li .small-photo.landscape {
     aspect-ratio: 3/2;
   }
-
-  /* a:visited {
-    background-color: transparent;
-    color: #258;
-  } */
 
   a:link,
   a:visited,
