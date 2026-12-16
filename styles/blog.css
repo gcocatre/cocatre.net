@@ -37,6 +37,21 @@ section.blog-items {
   li {
     line-height: 2em;
     font-size: medium;
+    margin: 5ex auto;
+  }
+
+  li .small-photo {
+    width: auto;
+    max-width: 60vw;
+    height: auto !important;
+  }
+
+  li .small-photo.portrait {
+    aspect-ratio: 2/3;
+  }
+
+  li .small-photo.landscape {
+    aspect-ratio: 3/2;
   }
 
   /* a:visited {
