@@ -31,7 +31,7 @@ main.blog {
 }
 
 section.blog-items {
-  margin: 5rcap auto;
+  margin: 0 auto;
   padding: 0;
   max-width: 90svw;
   background-color: transparent;
@@ -44,7 +44,7 @@ section.blog-items {
   li {
     line-height: 2em;
     font-size: medium;
-    margin: 5ex auto;
+    margin: 5ex 0;
   }
 
   li .small-photo {
@@ -63,6 +63,15 @@ section.blog-items {
     aspect-ratio: 3/2;
   }
 
+  ul, li, h2, p {
+    margin: 0;
+    padding: 0;
+  }
+
+  h2 {
+    margin-bottom: 2rcap;
+  }
+
   a:link,
   a:visited,
   a:link:hover,
@@ -73,6 +82,6 @@ section.blog-items {
 }
 
 .blog-item {
-  margin: 0;
+  margin: 0 0 5rcap 0 !important;
   padding: 0;
 }
