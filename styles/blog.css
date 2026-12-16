@@ -47,22 +47,6 @@ section.blog-items {
     margin: 5ex 0;
   }
 
-  li .small-photo {
-    width: auto;
-    max-width: 90svw !important;
-    height: auto !important;
-    max-height: 100svh !important;
-    margin: 0;
-  }
-
-  li .small-photo.portrait {
-    aspect-ratio: 2/3;
-  }
-
-  li .small-photo.landscape {
-    aspect-ratio: 3/2;
-  }
-
   ul, li, h2, p {
     margin: 0;
     padding: 0;
@@ -84,4 +68,40 @@ section.blog-items {
 .blog-item {
   margin: 0 0 5rcap 0 !important;
   padding: 0;
+}
+
+@media (aspect-ratio <= 2/3) {
+  img.small-photo.portrait {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  img.small-photo.landscape {
+    width: 100% !important;
+    height: auto !important;
+  }
+}
+
+@media (aspect-ratio > 2/3) and (aspect-ratio < 3/2) {
+  img.small-photo.portrait {
+    height: 80svh !important;
+    width: auto !important;
+  }
+
+  img.small-photo.landscape {
+    width: 100% !important;
+    height: auto !important;
+  }
+}
+
+@media (aspect-ratio >= 3/2) {
+  img.small-photo.portrait {
+    height: 80svh !important;
+    width: auto !important;
+  }
+
+  img.small-photo.landscape {
+    height: 80svh !important;
+    width: auto !important;
+  }
 }
