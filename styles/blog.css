@@ -32,6 +32,7 @@ main.blog {
 
 section.blog-items {
   margin: 5rcap auto;
+  padding: 0;
   max-width: 90svw;
   background-color: transparent;
   color: #ccc;
@@ -48,8 +49,10 @@ section.blog-items {
 
   li .small-photo {
     width: auto;
-    max-width: 100%;
+    max-width: 80svw !important;
     height: auto !important;
+    max-height: 90svh !important;
+    margin: 0;
   }
 
   li .small-photo.portrait {
@@ -67,4 +70,9 @@ section.blog-items {
     background-color: transparent;
     color: #39f !important;
   }
+}
+
+.blog-item {
+  margin: 0;
+  padding: 0;
 }
