@@ -17,7 +17,7 @@ main.blog {
     background-color: transparent;
     color: #ccc;
 
-    ul li {
+    li {
     line-height: 2em;
     font-size: medium;
     }
