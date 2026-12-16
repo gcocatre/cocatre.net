@@ -1,0 +1,54 @@
+main.blog {
+  margin: 0 auto;
+  padding: 0; */
+
+  h2, h3 {
+    background-color: transparent;
+    color: #fff;
+  }
+
+  hr {
+    margin: 5rcap 0;
+    background-color: transparent;
+    border: thin solid #222;
+  }
+
+  section.text {
+    background-color: transparent;
+    color: #ccc;
+
+    ul li {
+    line-height: 2em;
+    font-size: medium;
+    }
+  }
+}
+
+section.blog-items {
+  margin: 5rcap auto;
+  max-width: 60vw;
+  background-color: transparent;
+  color: #ccc;
+
+  ul {
+    list-style-type: none;
+  }
+
+  li {
+    line-height: 2em;
+    font-size: medium;
+  }
+
+  /* a:visited {
+    background-color: transparent;
+    color: #258;
+  } */
+
+  a:link,
+  a:visited,
+  a:link:hover,
+  a:visited:hover {
+    background-color: transparent;
+    color: #39f !important;
+  }
+}

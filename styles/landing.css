@@ -1,0 +1,76 @@
+body#landing-page {
+  section {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 5svw 5svw;
+    width: 80svw;
+    /* max-height: 80svh; */
+    margin: 5svh auto;
+    padding: 0;
+
+    div {
+      display: block;
+      margin: 1em;
+      padding: 0 auto;
+      width: auto;
+      height: auto;
+      max-width: 60svw;
+      max-height: 60svh;
+      border: none;
+      text-align: center;
+      font-size: large;
+    }
+
+    div a:link,
+    div a:visited,
+    div a:link:hover,
+    div a:visited:hover {
+      display: inline-block;
+      margin: 0 auto;
+      padding: 0;
+      border: none;
+    }
+
+    div img {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: 30svw;
+      max-height: 60svh;
+      margin: 0 auto;
+      border: thick solid #39f;
+    }
+
+    div img.external {
+      border: thick solid #f93;
+    }
+
+    #landing-page-avatar {
+      border-radius: 50%;
+    }
+
+    #instagram-qr-code {
+      border-radius: 10%;
+    }
+  }
+
+  footer a:link,
+  footer a:visited,
+  footer a:link:hover,
+  footer a:visited:hover {
+    color: #39f;
+    background-color: transparent;
+    text-decoration: none;
+  }
+
+  footer a[target="_blank"]:link,
+  footer a[target="_blank"]:visited,
+  footer a[target="_blank"]:link:hover,
+  footer a[target="_blank"]:visited:hover {
+    background-color: inherit;
+    color: #f93 !important;
+  }
+}
