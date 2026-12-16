@@ -96,12 +96,12 @@ section.blog-items {
 
 @media (aspect-ratio >= 3/2) {
   img.small-photo.portrait {
-    height: 80svh !important;
+    height: 100svh !important;
     width: auto !important;
   }
 
   img.small-photo.landscape {
-    height: 80svh !important;
+    height: 90svh !important;
     width: auto !important;
   }
 }
