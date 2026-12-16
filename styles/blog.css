@@ -49,9 +49,9 @@ section.blog-items {
 
   li .small-photo {
     width: auto;
-    max-width: 80svw !important;
+    max-width: 90svw !important;
     height: auto !important;
-    max-height: 90svh !important;
+    max-height: 100svh !important;
     margin: 0;
   }
 
