@@ -28,6 +28,12 @@ main.blog {
     font-size: medium;
     }
   }
+
+  .blog-item-date {
+    text-align: right;
+    background-color: transparent;
+    color: #444;
+  }
 }
 
 section.blog-items {
