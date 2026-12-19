@@ -28,15 +28,6 @@ main.blog {
     font-size: medium;
     }
   }
-
-  .blog-item-date {
-    text-align: right;
-
-    time {
-      background-color: transparent;
-      color: #444;
-    }
-  }
 }
 
 section.blog-items {
@@ -77,6 +68,15 @@ section.blog-items {
 .blog-item {
   margin: 0 0 5rcap 0 !important;
   padding: 0;
+}
+
+.blog-item-date {
+  text-align: right !important;
+
+  time {
+    background-color: transparent;
+    color: #444;
+  }
 }
 
 @media (aspect-ratio <= 2/3) {
