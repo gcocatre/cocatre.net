@@ -31,8 +31,11 @@ main.blog {
 
   .blog-item-date {
     text-align: right;
-    background-color: transparent;
-    color: #444;
+
+    time {
+      background-color: transparent;
+      color: #444;
+    }
   }
 }
 
