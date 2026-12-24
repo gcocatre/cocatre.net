@@ -274,10 +274,6 @@ main.text {
 }
 
 section.text {
-  column-width: 26em;
-  column-gap: 3em;
-  column-rule: thin solid #222;
-
   p {
     margin: 0 0 2em 0;
     line-height: 2em;
@@ -320,6 +316,12 @@ section.text {
     background-color: inherit;
     color: #f93;
   }
+}
+
+section.columns {
+  column-width: 26em;
+  column-gap: 3em;
+  column-rule: thin solid #222;
 }
 
 footer {
