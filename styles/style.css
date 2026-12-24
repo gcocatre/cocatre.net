@@ -169,6 +169,10 @@ header {
     height: 100%;
   }
 
+  #avatar:hover {
+    filter: brightness(150%);
+  }
+
   h1 {
     display: block;
     color: #999;
@@ -194,6 +198,12 @@ header {
 
   h1:hover {
     cursor: pointer;
+  }
+
+  h1:hover #author {
+    background-color: transparent;
+    color: #fff;
+    filter: brightness(200%);
   }
 
   h1 .current-location::before {
