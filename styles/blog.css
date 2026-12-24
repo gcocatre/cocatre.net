@@ -22,8 +22,6 @@ main.blog {
   section.text {
     background-color: transparent;
     color: #ccc;
-    scroll-margin: 3rcap;
-    scroll-padding: 3rcap;
 
     li {
     line-height: 2em;
@@ -70,16 +68,6 @@ section.blog-items {
 .blog-item {
   margin: 0 0 5rcap 0 !important;
   padding: 0;
-}
-
-.anchor-icon {
-  float: right;
-
-  img {
-    filter: invert(50%);
-    width: 1rcap;
-    height: 1rcap;
-  }
 }
 
 .blog-item-date {
