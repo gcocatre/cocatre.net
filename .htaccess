@@ -4,3 +4,5 @@ Options -Indexes
 RewriteEngine  on
 RewriteRule ^p/photographe.html$ /fr/about/ [L]
 RewriteRule ^$ /fr/ [L]
+RewriteCond %{HTTP_HOST} ^photographie\.cocatre\.net [NC]
+RewriteRule (.*) https://cocatre.net/$1 [L,R=301]
