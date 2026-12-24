@@ -8,26 +8,32 @@ main.blog {
   margin: 0 auto;
   padding: 0;
 
-  h2, h3 {
-    background-color: transparent;
-    color: #fff;
-  }
-
-  hr {
-    margin: 3rcap 0;
-    background-color: transparent;
-    border: thin solid #222;
-  }
-
   section.text {
     background-color: transparent;
     color: #ccc;
+    scroll-padding-top: 5rcap;
+    scroll-margin-top: 5rcap;
+
+    details > summary {
+      cursor: pointer;
+    }
+
+    h2, h3 {
+      background-color: transparent;
+      color: #fff;
+    }
 
     li {
     line-height: 2em;
     font-size: medium;
     }
   }
+}
+
+hr {
+  margin: 3rcap 0;
+  background-color: transparent;
+  border: thin solid #222;
 }
 
 section.blog-items {
@@ -63,11 +69,15 @@ section.blog-items {
     background-color: transparent;
     color: #39f !important;
   }
+
+  .blog-item {
+    margin: 0 0 5rcap 0 !important;
+    padding: 0;
+  }
 }
 
-.blog-item {
-  margin: 0 0 5rcap 0 !important;
-  padding: 0;
+section.text {
+  scroll-margin-top: 5rcap;
 }
 
 .blog-item-date {
