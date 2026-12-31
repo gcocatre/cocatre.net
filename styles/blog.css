@@ -82,11 +82,8 @@ section.text {
 
 .blog-item-date {
   text-align: right !important;
-
-  time {
-    background-color: transparent;
-    color: #444;
-  }
+  background-color: transparent;
+  color: #444;
 }
 
 @media (aspect-ratio <= 2/3) {
