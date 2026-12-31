@@ -84,6 +84,10 @@ section.text {
   text-align: right !important;
   background-color: transparent;
   color: #444;
+
+  time {
+    white-space: preserve nowrap;
+  }
 }
 
 @media (aspect-ratio <= 2/3) {
